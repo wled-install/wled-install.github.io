@@ -1,0 +1,205 @@
+{
+  "app": {
+    "intro": "Wähle zuerst deinen Controller. Danach zeigen wir nur Firmware, die dazu passt.",
+    "help": "Hilfe",
+    "tabs": {
+      "guided": "Geführte Auswahl",
+      "guidedSub": "Standard",
+      "versions": "Alle Versionen",
+      "versionsSub": "Übersicht als Tabelle",
+      "expert": "Expertenliste",
+      "expertSub": "Suche und Filter"
+    },
+    "steps": { "board": "Board", "software": "Software", "version": "Version", "variant": "Variante" },
+    "abc": "ABC! WLED Controller",
+    "abcNote": "Bei ABC!-Controllern ist die passende Firmware vorausgewählt, die Einstellungen sind bereits enthalten.",
+    "otherChip": "Anderer Controller: nach Chip",
+    "versionCount_one": "{{count}} Version",
+    "versionCount_other": "{{count}} Versionen",
+    "chipHint": {
+      "ESP8266": "ältere, günstige Module (D1 mini, NodeMCU)",
+      "ESP32": "der Klassiker, die meisten Boards",
+      "ESP32-C3": "klein, ein Kern, USB direkt",
+      "ESP32-S2": "z. B. Lolin S2 mini",
+      "ESP32-S3": "schnell, oft 8 oder 16 MB, OPI",
+      "ESP32-P4": "neu, sehr leistungsstark"
+    },
+    "whichSoftware": "Welche Software für {{chip}}?",
+    "forMost": "Für die meisten",
+    "fork": "Fork",
+    "whichVersion": "{{line}}: welche Version?",
+    "whichVersionHint": "Im Zweifel die oberste stabile Version.",
+    "variantsFor_one": "{{count}} Variante für {{chip}}",
+    "variantsFor_other": "{{count}} Varianten für {{chip}}",
+    "chooseVariant": "Variante wählen",
+    "onlyOneVariant": "Für diese Version gibt es nur eine Variante.",
+    "whichVariant": "Welche Variante passt?",
+    "whichVariantText": "Ethernet nur, wenn das Board einen LAN-Anschluss hat. OPI/QSPI und Flash-Größe stehen auf dem Modul (z. B. „N16R8“ = 16 MB, OPI). Ist die Flash-Größe unbekannt, hilft die automatische Erkennung.",
+    "otherVersionsFor": "Andere Versionen für {{board}}",
+    "genericInstead": "Allgemeine Firmware ohne ABC!-Einstellungen:",
+    "genericChoose": "{{chip}} generisch wählen",
+    "basic": "Grundausstattung",
+    "channel": { "stable": "Stabil", "nightly": "Nightly", "old": "Älter", "exp": "Experimentell" },
+    "channelHelp": {
+      "stable": "Getestetes Release.",
+      "nightly": "Jede Nacht neu gebaut aus dem aktuellen Entwicklungsstand. Neueste Funktionen, kann Fehler enthalten.",
+      "old": "Ältere Version, z. B. für bestehende Installationen.",
+      "exp": "Zum Ausprobieren, nicht für den Dauerbetrieb."
+    },
+    "feature": { "ethernet": "Ethernet", "audioreactive": "Audio", "dmx": "DMX", "multi_relay": "MultiRelay", "psram": "PSRAM" },
+    "recommended": "Empfohlen",
+    "settingsIncluded": "Passende Einstellungen für dieses Board sind bereits enthalten. Nach dem Flashen nur noch WLAN einrichten.",
+    "built": "Build-Datum",
+    "everyNight": "jede Nacht neu",
+    "source": "Quelle",
+    "chip": "Chip",
+    "flash": "{{size}} MB Flash",
+    "install": "Über USB installieren",
+    "download": "Dateien herunterladen (ZIP)",
+    "downloading": "Lade Dateien …",
+    "problems": "Probleme bei der Installation? Tipps öffnen",
+    "whatIsFlashed": "Was wird geflasht? ({{count}} Teile aus genau diesem Build)",
+    "part": "Teil",
+    "address": "Adresse",
+    "size": "Größe",
+    "partsNote": "Bootloader und Partitionen stammen aus demselben Build wie die Firmware.",
+    "wifiAfter": "Nach der Installation WLAN einrichten",
+    "riskConfirm": "Ich habe verstanden: Diese Version ist nicht final getestet und kann Fehler enthalten.",
+    "role": { "bootloader": "Bootloader", "partitions": "Partitionstabelle", "boot_app0": "boot_app0", "app": "Firmware" },
+    "browser": {
+      "none": "Installation über USB ist in diesem Browser nicht möglich.",
+      "noneText": "Bitte die Seite am Computer in Chrome oder Edge öffnen. Herunterladen geht auch hier.",
+      "firefox": "Firefox wird für die USB-Installation nicht empfohlen.",
+      "firefoxText": "Es kann funktionieren, scheitert in der Praxis aber oft. Zuverlässig klappt es in Chrome oder Edge am Computer."
+    },
+    "detect": {
+      "unsure": "Chip unbekannt?",
+      "button": "Board automatisch erkennen (optional)",
+      "busy": "Verbinde über USB …",
+      "found": "Erkannt: {{chip}} · {{size}} MB Flash",
+      "askAbc": "Der Chip allein verrät nicht, ob es ein ABC!-Controller ist. Welcher Controller ist angeschlossen?",
+      "noAbc": "Dazu passt kein ABC!-Controller.",
+      "other": "Anderer {{chip}}-Controller (generisch)",
+      "generic": "{{chip}}-Controller (generisch)",
+      "discard": "Erkennung verwerfen",
+      "failed": "Erkennung fehlgeschlagen: {{msg}}",
+      "unsupported": "Dieser Chip wird hier nicht angeboten: {{chip}}"
+    },
+    "versions": {
+      "intro": "Alle Versionen auf einen Blick. Wähle dein Board, um nur passende Firmware zu sehen.",
+      "all": "Alle",
+      "coverage": "Welche Version gibt es für welchen Chip?",
+      "version": "Version",
+      "kind": "Art",
+      "coverageNote": "Punkt = mindestens eine Variante vorhanden. Board oben wählen, um Varianten zu sehen und zu installieren.",
+      "software": "Software",
+      "recNote": "★ = empfohlen für dieses Board.",
+      "variantsOf": "Varianten von {{name}}",
+      "pick": "Version in der Tabelle anklicken."
+    },
+    "expert": {
+      "intro": "Für alle, die genau wissen, was sie suchen. Empfehlungen für ABC!-Boards stehen oben.",
+      "count": "{{n}} von {{total}}",
+      "search": "Suchen, z. B. „S3 16 MB“, „Ethernet Audio“, „V57“",
+      "chip": "Chip",
+      "software": "Software",
+      "kind": "Art",
+      "feature": "Merkmal",
+      "abcOnly": "Nur ABC!",
+      "recGroup": "Empfohlen für ABC!-Boards",
+      "none": "Keine Firmware passt zu diesen Filtern.",
+      "reset": "Filter zurücksetzen",
+      "install": "Auswählen"
+    },
+    "helpTitle": "Hilfe bei Problemen",
+    "helpChip": "Tipps für {{chip}} stehen oben.",
+    "helpGeneric": "Die häufigsten Probleme und ihre Lösung.",
+    "important": "wichtig für {{chip}}",
+    "close": "Schließen",
+    "tips": [
+      {
+        "id": "port",
+        "chips": "all",
+        "title": "Kein Gerät in der Liste beim Verbinden",
+        "items": [
+          "USB-Kabel prüfen: Viele Kabel laden nur und übertragen keine Daten. Anderes Kabel probieren.",
+          "Anderen USB-Anschluss am Computer nehmen, möglichst direkt, ohne Hub.",
+          "Treiber installieren, passend zum USB-Chip auf dem Board: CP210x (kleiner quadratischer Chip), CH34x (rechteckiger Chip) oder CH9102x (kleiner quadratischer Chip). Danach den Browser neu starten.",
+          "Andere Programme schließen, die den Anschluss belegen (Arduino IDE, PlatformIO-Monitor, andere Browser-Tabs)."
+        ]
+      },
+      {
+        "id": "boot",
+        "chips": ["ESP32-C3", "ESP32-S2", "ESP32-S3", "ESP32-P4"],
+        "title": "Boot-Taster: Verbinden klappt nicht (ESP32-C3, -S2, -S3)",
+        "items": [
+          "USB-Kabel abziehen.",
+          "Den Boot-Taster drücken und halten (der zweite Taster, nicht Reset).",
+          "Kabel einstecken, dann den Taster loslassen.",
+          "Jetzt auf „Über USB installieren“ klicken und den Anschluss wählen."
+        ]
+      },
+      {
+        "id": "reset",
+        "chips": "all",
+        "title": "Nach der Installation passiert nichts",
+        "items": [
+          "Einmal Reset drücken oder den Controller kurz vom Strom trennen. Bei ESP32-C3, -S2 und -S3 ist das nach dem Flashen oft nötig.",
+          "Bleibt die Anzeige bei „Wrapping up“ stehen, kann der Dialog geschlossen werden. Die Firmware ist dann trotzdem installiert."
+        ]
+      },
+      {
+        "id": "loop",
+        "chips": "all",
+        "title": "Controller startet ständig neu oder bleibt dunkel",
+        "items": [
+          "Falsche Variante erwischt? Bei ESP32-S3 auf OPI oder QSPI und die Flash-Größe achten (Aufdruck auf dem Modul, z. B. „N16R8“ = 16 MB, OPI). Die automatische Erkennung hilft dabei.",
+          "Neu installieren und im Dialog „Gerät löschen“ wählen. Achtung: Dabei gehen die gespeicherten Einstellungen verloren.",
+          "Netzteil prüfen: Zu schwache Versorgung führt zu Neustarts, sobald LEDs leuchten."
+        ]
+      },
+      {
+        "id": "wifi",
+        "chips": "all",
+        "title": "WLAN-Einrichtung erscheint nicht",
+        "items": [
+          "Controller neu starten und etwa 30 Sekunden warten.",
+          "Alternativ mit dem WLAN „WLED-AP“ verbinden (Passwort wled1234) und im Browser 4.3.2.1 öffnen. Dort das eigene WLAN eintragen."
+        ]
+      },
+      {
+        "id": "keep",
+        "chips": "all",
+        "title": "Bleiben meine Einstellungen erhalten?",
+        "items": [
+          "Beim normalen Update ja. Nur mit „Gerät löschen“ wird alles zurückgesetzt.",
+          "Bei ABC!-Controllern mit empfohlener Firmware sind die passenden Einstellungen bereits in der Firmware enthalten.",
+          "Tipp: Vorher in WLED unter Einstellungen → Sicherheit & Updates eine Sicherung der Konfiguration herunterladen."
+        ]
+      },
+      {
+        "id": "browser",
+        "chips": "all",
+        "title": "Welcher Browser funktioniert?",
+        "items": [
+          "Zuverlässig: Chrome oder Edge am Computer.",
+          "Firefox: kann funktionieren, scheitert aber oft.",
+          "Safari, iPhone, iPad und Android-Handys: Installation über USB nicht möglich, nur Download."
+        ]
+      },
+      {
+        "id": "more",
+        "chips": "all",
+        "title": "Weitere Hilfe",
+        "items": [
+          "WLED FAQ mit häufigen Fragen: wled-faq.github.io",
+          "WLED-Wiki (Englisch): kno.wled.ge",
+          "Bei ABC!-Controllern: Kontakt über den MyHome-Control-Shop"
+        ]
+      }
+    ],
+    "disclaimerTitle": "Haftungsausschluss",
+    "compileLink": "Eigene Firmware kompilieren",
+    "license": "Software-Lizenzen (PDF)"
+  }
+}

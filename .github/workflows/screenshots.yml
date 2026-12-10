@@ -1,0 +1,37 @@
+# Linux screenshot baselines (owner decision 15, 2026-11-27): CI runs on ubuntu-latest, where fonts
+# render differently than on Windows. This workflow records the baselines on the same runner image
+# as CI and uploads them as an artifact; `npm run e2e:fetch-linux` downloads them into
+# tests/e2e/__screenshots__/linux, and they reach main through a normal PR (with CI).
+# Start manually (Actions → Screenshots → Run workflow), only after an intended visual change.
+name: Screenshots
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linux-baselines:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      # same placeholders as ci.yml: the tests request the firmware parts (TODO 21)
+      - run: npm run stub-firmware
+      - run: npm run e2e:update:ci
+        env:
+          E2E_UPDATE: '1'
+          FIRMWARE_DIR: .firmware-out/stub
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-screenshots
+          path: tests/e2e/__screenshots__/linux/
+          if-no-files-found: error
+          retention-days: 30

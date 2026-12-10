@@ -1,0 +1,26 @@
+{
+  "shell": {
+    "tools": "Werkzeuge",
+    "language": "Sprache",
+    "theme": "Darstellung",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "themeSystem": "Wie System",
+    "skip": "Zum Inhalt springen"
+  },
+  "footer": {
+    "useful": "Nützliche Informationen",
+    "wiki": "WLED-Wiki (Englisch)",
+    "shops": "Professionelle WLED-Controller",
+    "imprint": "Impressum",
+    "privacy": "Datenschutzerklärung"
+  },
+  "carousel": {
+    "label": "Produkte im Shop",
+    "prev": "Vorheriges Bild",
+    "next": "Nächstes Bild",
+    "slide": "Bild {{n}} von {{total}}",
+    "pause": "Anhalten",
+    "play": "Abspielen"
+  }
+}

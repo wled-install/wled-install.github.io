@@ -1,0 +1,34 @@
+[
+  {
+    "urls": [
+      "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32_WROVER.json",
+      "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32_WROVER_noimprov.json",
+      "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32_WROVER.bin"
+    ],
+    "reason": "Firmware größer als App-Bereich der Partitionstabelle; vom Inhaber am 2026-11-26 entfernt (TODO 12)"
+  },
+  {
+    "urls": [
+      "/manifest_dir/manifest_Standard_version_0_14_4_V4_ESPIDF_4_4_3_based_EXPERIMENTAL_should_solve_reboot_issue_WLED_0.14.4_ESP32_audioreactive_V4.json",
+      "/manifest_dir/manifest_Standard_version_0_14_4_V4_ESPIDF_4_4_3_based_EXPERIMENTAL_should_solve_reboot_issue_WLED_0.14.4_ESP32_audioreactive_V4_noimprov.json",
+      "/bin_dir/1_Standard_version/0.14.4_V4_(ESP-IDF_4.4.3_based, EXPERIMENTAL, should solve reboot issue)/WLED_0.14.4_ESP32_audioreactive_V4.bin"
+    ],
+    "reason": "Alter ESP-IDF-4.4.3-Build (0.14.4 V4, experimentell); WLED 16.0.1 basiert bereits auf dem neuen ESP-IDF; vom Inhaber am 2026-11-26 entfernt"
+  },
+  {
+    "urls": [
+      "/manifest_dir/manifest_Standard_version_0_14_4_V4_ESPIDF_4_4_3_based_EXPERIMENTAL_should_solve_reboot_issue_WLED_0.14.4_ESP32_ETH_audioreactive_V4.json",
+      "/manifest_dir/manifest_Standard_version_0_14_4_V4_ESPIDF_4_4_3_based_EXPERIMENTAL_should_solve_reboot_issue_WLED_0.14.4_ESP32_ETH_audioreactive_V4_noimprov.json",
+      "/bin_dir/1_Standard_version/0.14.4_V4_(ESP-IDF_4.4.3_based, EXPERIMENTAL, should solve reboot issue)/WLED_0.14.4_ESP32_ETH_audioreactive_V4.bin"
+    ],
+    "reason": "Alter ESP-IDF-4.4.3-Build (0.14.4 V4, experimentell); WLED 16.0.1 basiert bereits auf dem neuen ESP-IDF; vom Inhaber am 2026-11-26 entfernt"
+  },
+  {
+    "urls": [
+      "/manifest_dir/manifest_Standard_version_0_14_4_V4_ESPIDF_4_4_3_based_EXPERIMENTAL_should_solve_reboot_issue_WLED_0.14.4_ESP32_Ethernet_V4.json",
+      "/manifest_dir/manifest_Standard_version_0_14_4_V4_ESPIDF_4_4_3_based_EXPERIMENTAL_should_solve_reboot_issue_WLED_0.14.4_ESP32_Ethernet_V4_noimprov.json",
+      "/bin_dir/1_Standard_version/0.14.4_V4_(ESP-IDF_4.4.3_based, EXPERIMENTAL, should solve reboot issue)/WLED_0.14.4_ESP32_Ethernet_V4.bin"
+    ],
+    "reason": "Alter ESP-IDF-4.4.3-Build (0.14.4 V4, experimentell); WLED 16.0.1 basiert bereits auf dem neuen ESP-IDF; vom Inhaber am 2026-11-26 entfernt"
+  }
+]

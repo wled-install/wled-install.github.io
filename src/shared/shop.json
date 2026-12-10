@@ -1,0 +1,126 @@
+{
+  "_comment": "G-04: shop links per region. To drop the Amazon link for North America later, set northAmerica.enabled to false (then everyone gets 'default').",
+  "default": [
+    {
+      "name": {
+        "de": "WLED Shop (weltweit)",
+        "en": "WLED Shop (worldwide)"
+      },
+      "url": "https://wled.shop"
+    },
+    {
+      "name": {
+        "de": "MyHome-Control Shop (Deutschland)",
+        "en": "MyHome-Control Shop (Germany)"
+      },
+      "url": "https://shop.myhome-control.de"
+    }
+  ],
+  "northAmerica": {
+    "enabled": true,
+    "links": [
+      {
+        "name": {
+          "de": "Amazon Shop (USA, Kanada)",
+          "en": "Amazon Shop (US, Canada)"
+        },
+        "url": "https://www.amazon.com/s?me=A2DSSUJJJHGC0W"
+      },
+      {
+        "name": {
+          "de": "MyHome-Control Shop (Deutschland)",
+          "en": "MyHome-Control Shop (Germany)"
+        },
+        "url": "https://shop.myhome-control.de"
+      }
+    ],
+    "languageSuffixes": ["-US", "-CA", "-MX"],
+    "timeZones": [
+      "America/New_York",
+      "America/Detroit",
+      "America/Kentucky/Louisville",
+      "America/Kentucky/Monticello",
+      "America/Indiana/Indianapolis",
+      "America/Indiana/Vincennes",
+      "America/Indiana/Winamac",
+      "America/Indiana/Marengo",
+      "America/Indiana/Petersburg",
+      "America/Indiana/Vevay",
+      "America/Chicago",
+      "America/Indiana/Tell_City",
+      "America/Indiana/Knox",
+      "America/Menominee",
+      "America/North_Dakota/Center",
+      "America/North_Dakota/New_Salem",
+      "America/North_Dakota/Beulah",
+      "America/Denver",
+      "America/Boise",
+      "America/Phoenix",
+      "America/Los_Angeles",
+      "America/Anchorage",
+      "America/Juneau",
+      "America/Sitka",
+      "America/Metlakatla",
+      "America/Yakutat",
+      "America/Nome",
+      "America/Adak",
+      "Pacific/Honolulu",
+      "America/Toronto",
+      "America/Vancouver",
+      "America/Edmonton",
+      "America/Winnipeg",
+      "America/Halifax",
+      "America/St_Johns",
+      "America/Regina",
+      "America/Whitehorse",
+      "America/Iqaluit",
+      "America/Moncton",
+      "America/Mexico_City",
+      "America/Cancun",
+      "America/Merida",
+      "America/Monterrey",
+      "America/Matamoros",
+      "America/Chihuahua",
+      "America/Mazatlan",
+      "America/Hermosillo",
+      "America/Tijuana",
+      "America/Bahia_Banderas",
+      "America/Ojinaga"
+    ]
+  },
+  "carousel": {
+    "link": "https://shop.myhome-control.de",
+    "items": [
+      {
+        "image": "carousel/werbung1.webp",
+        "alt": "WLED Controller Board V43",
+        "width": 1200,
+        "height": 388
+      },
+      {
+        "image": "carousel/werbung2.webp",
+        "alt": "WLED Controller Board mini V73",
+        "width": 1200,
+        "height": 385
+      },
+      {
+        "image": "carousel/werbung3.webp",
+        "alt": "WLED LineIn-to-I2S Adapter",
+        "width": 1200,
+        "height": 389
+      },
+      {
+        "image": "carousel/werbung4.webp",
+        "alt": "WLED Ethernet Adapter for WLED Controller V43",
+        "width": 1200,
+        "height": 390
+      },
+      {
+        "image": "carousel/werbung5.webp",
+        "alt": "WLED RS-485/DMX adapter",
+        "width": 1200,
+        "height": 411
+      }
+    ]
+  }
+}

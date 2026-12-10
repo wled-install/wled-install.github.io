@@ -1,0 +1,59 @@
+# Deploy to GitHub Pages via actions/deploy-pages (E5): firmware comes from the release assets,
+# not from git. Also the "Run workflow" button after uploading firmware in the browser (INS-61, A).
+# Invalid packages stop the run before anything is published; the site online stays as it is (INS-62).
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      FIRMWARE_DIR: .firmware-out/releases
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - run: npm run fetch-firmware -- --out "$FIRMWARE_DIR"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+      - run: npm run build-index -- --fw "$FIRMWARE_DIR"
+      # base path of the Pages site: "" in production, "/<repo>" for a preview (G-39)
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: npm run build
+        env:
+          COPY_FIRMWARE: '1'
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      - run: npm run check-site-size -- dist
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

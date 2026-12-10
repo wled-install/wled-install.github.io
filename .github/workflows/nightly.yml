@@ -1,0 +1,155 @@
+# Nightly builds from data/nightly.json (replaces nightly_build_*.yaml): build every env, package it,
+# upload the ZIPs as assets of the release "<build>-nightly" (E5), then deploy the site.
+# Release watcher (INS-80): in the same run, new upstream releases (data/nightly.json "releases")
+# are built from their tag and uploaded as "<line>-<version>-stable"; the site shows them without
+# a catalog edit.
+# Steps only call npm scripts, so every stage runs locally the same way (AGENTS.md).
+name: Nightly
+
+on:
+  schedule:
+    - cron: '15 2 * * *'
+  workflow_dispatch:
+    inputs:
+      build:
+        description: 'Nur diesen Build (ID aus data/nightly.json), leer = alle'
+        required: false
+        default: ''
+      releases:
+        description: 'Release-Wächter ausführen (neue Releases bauen)'
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      builds: ${{ steps.plan.outputs.builds }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - id: plan
+        run: npm run nightly-build -- --plan --only "$BUILD"
+        env:
+          BUILD: ${{ inputs.build }}
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: write # create the release and upload assets
+    strategy:
+      fail-fast: false
+      matrix:
+        build: ${{ fromJSON(needs.plan.outputs.builds) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: nightly/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.platformio
+          key: pio-${{ matrix.build }}-${{ hashFiles('data/nightly.json', 'nightly/**') }}
+          restore-keys: pio-${{ matrix.build }}-
+      - run: npm ci
+      - run: pip install -r nightly/requirements.txt
+      - run: npm run nightly-build -- "$BUILD" --zip nightly-assets
+        env:
+          BUILD: ${{ matrix.build }}
+      - run: npm run upload-firmware -- "$BUILD-nightly" nightly-assets
+        env:
+          BUILD: ${{ matrix.build }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  release-plan:
+    if: ${{ github.event_name == 'schedule' || inputs.releases }}
+    runs-on: ubuntu-latest
+    outputs:
+      releases: ${{ steps.plan.outputs.releases }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - id: plan
+        run: npm run release-watch -- --plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  release-build:
+    needs: release-plan
+    if: ${{ needs.release-plan.outputs.releases != '[]' && needs.release-plan.outputs.releases != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write # create the release and upload assets
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include: ${{ fromJSON(needs.release-plan.outputs.releases) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: nightly/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.platformio
+          key: pio-release-${{ matrix.watch }}-${{ hashFiles('data/nightly.json', 'nightly/**') }}
+          restore-keys: pio-release-${{ matrix.watch }}-
+      - run: npm ci
+      - run: pip install -r nightly/requirements.txt
+      - run: npm run nightly-build -- --release "$WATCH" --tag "$TAG" --envs "$ENVS" --zip release-assets
+        env:
+          WATCH: ${{ matrix.watch }}
+          TAG: ${{ matrix.tag }}
+          ENVS: ${{ matrix.envs }}
+      # also after a failed build: records the failed attempt (at most 3 per env and release)
+      - if: ${{ !cancelled() }}
+        run: npm run release-watch -- --upload "$WATCH" "$TAG" release-assets --envs "$ENVS"
+        env:
+          WATCH: ${{ matrix.watch }}
+          TAG: ${{ matrix.tag }}
+          ENVS: ${{ matrix.envs }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+
+  deploy:
+    needs: [build, release-build]
+    if: ${{ !cancelled() }}
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy.yml

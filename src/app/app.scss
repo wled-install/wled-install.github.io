@@ -1,0 +1,78 @@
+// Install-specific styles (shared tokens come from src/shared/styles/shared.scss)
+.wled-pick {
+  cursor: pointer;
+  border-color: var(--bs-border-color);
+  color: inherit;
+  background: var(--bs-body-bg);
+  &:hover {
+    border-color: var(--bs-secondary-color);
+  }
+  &[aria-pressed='true'] {
+    border-color: var(--bs-primary);
+    box-shadow: inset 0 0 0 1px var(--bs-primary);
+  }
+}
+.wled-thumb {
+  flex: 0 0 56px;
+  width: 56px;
+  height: 40px;
+  border-radius: 0.375rem;
+  background: var(--bs-tertiary-bg);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--bs-secondary-color);
+  overflow: hidden;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+.wled-detect {
+  border-style: dashed !important;
+}
+.wled-dotc {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--bs-success);
+}
+.wled-coverage th:first-child {
+  white-space: nowrap;
+}
+.wled-sticky {
+  position: sticky;
+  top: 1rem;
+}
+.text-transform-none {
+  text-transform: none;
+}
+.min-w-0 {
+  min-width: 0;
+}
+.wled-drawer {
+  margin: 0 0 0 auto;
+  height: 100dvh;
+  max-height: 100dvh;
+  width: min(520px, 100%);
+  border: 0;
+  border-left: 1px solid var(--bs-border-color);
+  padding: 0;
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+  &::backdrop {
+    background: rgb(0 0 0 / 0.4);
+  }
+  .wled-drawer-in {
+    padding: 1rem;
+    overflow-y: auto;
+    height: 100%;
+  }
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+}

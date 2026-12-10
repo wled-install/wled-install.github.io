@@ -1,0 +1,506 @@
+{
+  "schema": 1,
+  "builds": [
+    {
+      "id": "wled-16x",
+      "line": "wled",
+      "repo": "wled/WLED",
+      "ref": "16_x",
+      "npm": true,
+      "override": "nightly/wled-16x.ini",
+      "envs": [
+        {
+          "env": "nodemcuv2",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a.)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc.)"
+          }
+        },
+        {
+          "env": "nodemcuv2_160",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a., auf 160 MHz übertaktet)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc., overclock to 160 MHz)"
+          }
+        },
+        {
+          "env": "nodemcuv2_compat",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a., COMPAT: besser für manche ESP8266-Boards)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc., COMPAT: better for some ESP8266 boards)"
+          }
+        },
+        {
+          "env": "esp32c3dev",
+          "board": null,
+          "label": {
+            "de": "ESP32-C3 (4 MB Flash)",
+            "en": "ESP32-C3 (4MB Flash)"
+          }
+        },
+        {
+          "env": "lolin_s2_mini",
+          "board": null,
+          "label": {
+            "de": "ESP32-S2 (4 MB Flash, mit Usermod Audio Reactive)",
+            "en": "ESP32-S2 (4MB Flash, with Audio reactive Usermod)"
+          }
+        },
+        {
+          "env": "esp32s3dev_16MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (16 MB Flash, OPI-Flash, mit Usermod Audio Reactive)",
+            "en": "ESP32-S3 (16MB Flash, OPI FLASH, with Audio reactive Usermod)"
+          }
+        },
+        {
+          "env": "esp32s3_4M_qspi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (4 MB Flash, mit Usermod Audio Reactive)",
+            "en": "ESP32-S3 (4MB Flash, with Audio reactive Usermod)"
+          }
+        },
+        {
+          "env": "esp32s3dev_8MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (8 MB Flash, OPI-Flash, mit Usermod Audio Reactive)",
+            "en": "ESP32-S3 (8MB Flash, OPI FLASH, with Audio reactive Usermod)"
+          }
+        },
+        {
+          "env": "esp32dev",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive)",
+            "en": "ESP32 (4MB Flash, with Audio reactive Usermod)"
+          }
+        },
+        {
+          "env": "esp32_wrover",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, für WROVER: mit PSRAM)",
+            "en": "ESP32 (4MB Flash, with Audio reactive Usermod, for WROVER: with PSRAM)"
+          }
+        },
+        {
+          "env": "esp32_eth",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, Ethernet, mit Usermod Audio Reactive)",
+            "en": "ESP32 (4MB Flash, Ethernet, with Audio reactive Usermod)"
+          }
+        },
+        {
+          "env": "esp32dev_ETH_ABCV43_qio",
+          "board": "v43",
+          "label": {
+            "de": "WLED Controller V43, ESP32, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+            "en": "WLED Controller V43, ESP32, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+          }
+        },
+        {
+          "env": "esp32dev_ETH_ABCV57_PSRAM2MB_8MB_qio",
+          "board": "v57",
+          "label": {
+            "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+            "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+          }
+        },
+        {
+          "env": "esp32c3dev_ARE",
+          "board": null,
+          "label": {
+            "de": "ESP32-C3 (4 MB Flash, mit Usermod Audio Reactive)",
+            "en": "ESP32-C3 (4MB Flash, with Audio reactive Usermod)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wled-main",
+      "line": "wled",
+      "repo": "wled/WLED",
+      "ref": "main",
+      "npm": true,
+      "override": "nightly/wled-main.ini",
+      "envs": [
+        {
+          "env": "nodemcuv2",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a.)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc.)"
+          }
+        },
+        {
+          "env": "nodemcuv2_160",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a., auf 160 MHz übertaktet)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc., overclock to 160 MHz)"
+          }
+        },
+        {
+          "env": "nodemcuv2_compat",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a., COMPAT: besser für manche ESP8266-Boards)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc., COMPAT: better for some ESP8266 boards)"
+          }
+        },
+        {
+          "env": "esp32c3dev",
+          "board": null,
+          "label": {
+            "de": "ESP32-C3 (4 MB Flash)",
+            "en": "ESP32-C3 (4MB Flash)"
+          }
+        },
+        {
+          "env": "lolin_s2_mini",
+          "board": null,
+          "label": {
+            "de": "ESP32-S2 (4 MB Flash)",
+            "en": "ESP32-S2 (4MB Flash)"
+          }
+        },
+        {
+          "env": "esp32s3dev_16MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (16 MB Flash, OPI-Flash)",
+            "en": "ESP32-S3 (16MB Flash, OPI FLASH)"
+          }
+        },
+        {
+          "env": "esp32s3_4M_qspi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (4 MB Flash)",
+            "en": "ESP32-S3 (4MB Flash)"
+          }
+        },
+        {
+          "env": "esp32s3dev_8MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (8 MB Flash, OPI-Flash)",
+            "en": "ESP32-S3 (8MB Flash, OPI FLASH)"
+          }
+        },
+        {
+          "env": "esp32dev",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash)",
+            "en": "ESP32 (4MB Flash)"
+          }
+        },
+        {
+          "env": "esp32_wrover",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, für WROVER: mit PSRAM)",
+            "en": "ESP32 (4MB Flash, for WROVER: with PSRAM)"
+          }
+        },
+        {
+          "env": "esp32_eth",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, Ethernet)",
+            "en": "ESP32 (4MB Flash, Ethernet)"
+          }
+        },
+        {
+          "env": "esp32dev_ETH_ABCV43_qio",
+          "board": "v43",
+          "label": {
+            "de": "WLED Controller V43, ESP32, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+            "en": "WLED Controller V43, ESP32, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+          }
+        },
+        {
+          "env": "esp32dev_ETH_ABCV57_PSRAM2MB_8MB_qio",
+          "board": "v57",
+          "label": {
+            "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+            "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mm-mdev",
+      "line": "mm",
+      "repo": "MoonModules/WLED-MM",
+      "ref": "mdev",
+      "npm": false,
+      "override": null,
+      "envs": [
+        {
+          "env": "esp32S3_8MB_M",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (8 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+            "en": "ESP32-S3 (8MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+          }
+        },
+        {
+          "env": "esp32_4MB_M",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+            "en": "ESP32 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+          }
+        },
+        {
+          "env": "esp32_4MB_S",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, S: Audio Reactive, keine weiteren Usermods)",
+            "en": "ESP32 (4MB Flash, S: Audioreactive, no other Usermods included)"
+          }
+        },
+        {
+          "env": "esp32_4MB_V4_M",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder, auf Basis von ESP-IDF V4 (behebt Neustart-Probleme))",
+            "en": "ESP32 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder, ESPIDF V4 based (fixes reboot issues))"
+          }
+        },
+        {
+          "env": "esp32_4MB_V4_S",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, S: Audio Reactive, keine weiteren Usermods, auf Basis von ESP-IDF V4 (behebt Neustart-Probleme))",
+            "en": "ESP32 (4MB Flash, S: Audioreactive, no other Usermods included, ESPIDF V4 based (fixes reboot issues))"
+          }
+        },
+        {
+          "env": "esp32_4MB_XL",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, XL: Audio Reactive, viele Usermods)",
+            "en": "ESP32 (4MB Flash, XL: Audioreactive, Lots of usermods included)"
+          }
+        },
+        {
+          "env": "esp32c3dev_4MB_M",
+          "board": null,
+          "label": {
+            "de": "ESP32-C3 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+            "en": "ESP32-C3 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+          }
+        },
+        {
+          "env": "esp32s2_PSRAM_M",
+          "board": null,
+          "label": {
+            "de": "ESP32-S2 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+            "en": "ESP32-S2 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+          }
+        },
+        {
+          "env": "esp32s2_PSRAM_S",
+          "board": null,
+          "label": {
+            "de": "ESP32-S2 (4 MB Flash, S: Audio Reactive, keine weiteren Usermods)",
+            "en": "ESP32-S2 (4MB Flash, S: Audioreactive, no other Usermods included)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "blaz-dev",
+      "line": "blaz",
+      "repo": "blazoncek/WLED",
+      "ref": "dev",
+      "npm": true,
+      "override": null,
+      "envs": [
+        {
+          "env": "esp32s3dev_16MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (16 MB Flash, OPI-Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+            "en": "ESP32-S3 (16MB Flash, OPI FLASH, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+          }
+        },
+        {
+          "env": "esp32s3_4M_qspi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (4 MB Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+            "en": "ESP32-S3 (4MB Flash, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+          }
+        },
+        {
+          "env": "esp32s3dev_8MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (8 MB Flash, OPI-Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+            "en": "ESP32-S3 (8MB Flash, OPI FLASH, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+          }
+        },
+        {
+          "env": "esp32dev",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+            "en": "ESP32 (4MB Flash, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+          }
+        },
+        {
+          "env": "esp32_wrover",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, für WROVER: mit PSRAM, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+            "en": "ESP32 (4MB Flash, with Audio reactive Usermod, for WROVER: with PSRAM, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+          }
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "id": "wled",
+      "line": "wled",
+      "repo": "wled/WLED",
+      "tag": "^v(\\d+\\.\\d+\\.\\d+)$",
+      "since": "16.0.1",
+      "npm": true,
+      "override": null,
+      "envs": [
+        {
+          "env": "nodemcuv2",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a.)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc.)"
+          }
+        },
+        {
+          "env": "nodemcuv2_160",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a., auf 160 MHz übertaktet)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc., overclock to 160 MHz)"
+          }
+        },
+        {
+          "env": "nodemcuv2_compat",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (4 MB Flash: D1 mini u. a., COMPAT: besser für manche ESP8266-Boards)",
+            "en": "ESP8266 (4MB Flash: D1 mini etc., COMPAT: better for some ESP8266 boards)"
+          }
+        },
+        {
+          "env": "esp8266_2m",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (2 MB Flash)",
+            "en": "ESP8266 (2MB Flash)"
+          }
+        },
+        {
+          "env": "esp01_1m_full",
+          "board": null,
+          "label": {
+            "de": "ESP8266 (1 MB Flash: ESP-01, kein Update über WLAN)",
+            "en": "ESP8266 (1MB Flash: ESP-01, no wireless update)"
+          }
+        },
+        {
+          "env": "esp32dev",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash)",
+            "en": "ESP32 (4MB Flash)"
+          }
+        },
+        {
+          "env": "esp32_eth",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, Ethernet)",
+            "en": "ESP32 (4MB Flash, Ethernet)"
+          }
+        },
+        {
+          "env": "esp32_wrover",
+          "board": null,
+          "label": {
+            "de": "ESP32 (4 MB Flash, für WROVER: mit PSRAM)",
+            "en": "ESP32 (4MB Flash, for WROVER: with PSRAM)"
+          }
+        },
+        {
+          "env": "esp32c3dev",
+          "board": null,
+          "label": {
+            "de": "ESP32-C3 (4 MB Flash)",
+            "en": "ESP32-C3 (4MB Flash)"
+          }
+        },
+        {
+          "env": "esp32c3dev_qio",
+          "board": null,
+          "label": {
+            "de": "ESP32-C3 (4 MB Flash, QIO: schnellerer Flash, wenn das Board es kann)",
+            "en": "ESP32-C3 (4MB Flash, QIO: faster flash, if the board supports it)"
+          }
+        },
+        {
+          "env": "lolin_s2_mini",
+          "board": null,
+          "label": {
+            "de": "ESP32-S2 (4 MB Flash)",
+            "en": "ESP32-S2 (4MB Flash)"
+          }
+        },
+        {
+          "env": "esp32s3dev_16MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (16 MB Flash, OPI-Flash)",
+            "en": "ESP32-S3 (16MB Flash, OPI FLASH)"
+          }
+        },
+        {
+          "env": "esp32s3dev_8MB_opi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (8 MB Flash, OPI-Flash)",
+            "en": "ESP32-S3 (8MB Flash, OPI FLASH)"
+          }
+        },
+        {
+          "env": "esp32s3dev_8MB_qspi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (8 MB Flash, QSPI-Flash)",
+            "en": "ESP32-S3 (8MB Flash, QSPI FLASH)"
+          }
+        },
+        {
+          "env": "esp32s3_4M_qspi",
+          "board": null,
+          "label": {
+            "de": "ESP32-S3 (4 MB Flash)",
+            "en": "ESP32-S3 (4MB Flash)"
+          }
+        }
+      ]
+    }
+  ]
+}

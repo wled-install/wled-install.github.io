@@ -1,0 +1,839 @@
+{
+  "schema": 1,
+  "lines": [
+    {
+      "id": "wled",
+      "name": {
+        "de": "WLED (offiziell)",
+        "en": "WLED (official)"
+      },
+      "kind": "standard",
+      "repo": "wled/WLED",
+      "description": {
+        "de": "Die offizielle WLED-Firmware. Für die meisten Nutzer die richtige Wahl.",
+        "en": "The official WLED firmware. The right choice for most users."
+      }
+    },
+    {
+      "id": "mm",
+      "name": {
+        "de": "WLED MoonModules",
+        "en": "WLED MoonModules"
+      },
+      "kind": "fork",
+      "repo": "MoonModules/WLED-MM",
+      "description": {
+        "de": "Erweitertes Audio und 2D-Effekte. Größe S, M oder XL bestimmt den Funktionsumfang.",
+        "en": "Extended audio and 2D effects. Size S, M or XL sets the feature set."
+      }
+    },
+    {
+      "id": "blaz",
+      "name": {
+        "de": "Blazoncek-Fork",
+        "en": "Blazoncek fork"
+      },
+      "kind": "fork",
+      "repo": "blazoncek/WLED",
+      "description": {
+        "de": "Fork eines WLED-Kernentwicklers mit neuen Funktionen vor dem offiziellen Release.",
+        "en": "Fork by a WLED core developer with new features before the official release."
+      }
+    },
+    {
+      "id": "sr",
+      "name": {
+        "de": "WLED Sound Reactive",
+        "en": "WLED Sound Reactive"
+      },
+      "kind": "fork",
+      "repo": "atuline/WLED",
+      "description": {
+        "de": "Früherer Audio-Fork, inzwischen in WLED aufgegangen. Nur für bestehende Installationen.",
+        "en": "Former audio fork, now merged into WLED. Only for existing installations."
+      }
+    },
+    {
+      "id": "troy",
+      "name": {
+        "de": "Troys Fork für ESP32-P4",
+        "en": "Troy's fork for ESP32-P4"
+      },
+      "kind": "fork",
+      "repo": "troyhacks/WLED",
+      "description": {
+        "de": "Experimenteller Fork für den neuen ESP32-P4.",
+        "en": "Experimental fork for the new ESP32-P4."
+      }
+    }
+  ],
+  "boards": [
+    {
+      "id": "v43",
+      "name": "ABC! WLED Controller V43",
+      "chip": "ESP32",
+      "spec": {
+        "de": "ESP32 · 4 MB · Ethernet · Mikrofon-Anschluss",
+        "en": "ESP32 · 4 MB · Ethernet · microphone input"
+      },
+      "featured": true,
+      "image": "v43",
+      "recommended": "wled/16.0.1/ESP32_ETH_audioreactive_ABCV43_qio"
+    },
+    {
+      "id": "v57",
+      "name": "ABC! WLED Controller V57",
+      "chip": "ESP32",
+      "spec": {
+        "de": "ESP32 · 8 MB · 2 MB PSRAM · Ethernet · Relais",
+        "en": "ESP32 · 8 MB · 2 MB PSRAM · Ethernet · relay"
+      },
+      "featured": true,
+      "image": "v57",
+      "recommended": "wled/16.0.1/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio"
+    },
+    {
+      "id": "v73",
+      "name": "ABC! WLED Controller mini V73",
+      "chip": "ESP32",
+      "spec": {
+        "de": "ESP32 · 4 MB · kompakt",
+        "en": "ESP32 · 4 MB · compact"
+      },
+      "featured": true,
+      "image": "v73",
+      "recommended": "wled/16.0.1/ESP32_audioreactive_ABCV73_qio"
+    },
+    {
+      "id": "v47",
+      "name": "ABC! WLED Controller V47",
+      "chip": "ESP32",
+      "spec": null,
+      "featured": false,
+      "image": null,
+      "recommended": "wled/0.15.4/ESP32_ETH_audioreactive_ABCV47_qio"
+    },
+    {
+      "id": "p4v1",
+      "name": "ABC! WLED Shield ESP32-P4 V1",
+      "chip": "ESP32-P4",
+      "spec": null,
+      "featured": false,
+      "image": null,
+      "recommended": "troy/14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1"
+    },
+    {
+      "id": "p4v2",
+      "name": "ABC! WLED Shield ESP32-P4 V2",
+      "chip": "ESP32-P4",
+      "spec": null,
+      "featured": false,
+      "image": null,
+      "recommended": "troy/14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2"
+    }
+  ],
+  "releases": [
+    {
+      "id": "troy-14.5.1-exp",
+      "line": "troy",
+      "version": "14.5.1",
+      "channel": "exp",
+      "date": null,
+      "note": null
+    },
+    {
+      "id": "wled-16.0.1-stable",
+      "line": "wled",
+      "version": "16.0.1",
+      "channel": "stable",
+      "date": null,
+      "note": null
+    },
+    {
+      "id": "wled-0.15.4-stable",
+      "line": "wled",
+      "version": "0.15.4",
+      "channel": "stable",
+      "date": null,
+      "note": null
+    },
+    {
+      "id": "wled-0.15.3-stable",
+      "line": "wled",
+      "version": "0.15.3",
+      "channel": "stable",
+      "date": null,
+      "note": null
+    },
+    {
+      "id": "wled-0.14.4-old",
+      "line": "wled",
+      "version": "0.14.4",
+      "channel": "old",
+      "date": null,
+      "note": null
+    },
+    {
+      "id": "sr-0.13.4-old",
+      "line": "sr",
+      "version": "0.13.4",
+      "channel": "old",
+      "date": null,
+      "note": null
+    },
+    {
+      "id": "sr-0.13.0-beta-3-old",
+      "line": "sr",
+      "version": "0.13.0 beta 3",
+      "channel": "old",
+      "date": null,
+      "note": null
+    }
+  ],
+  "firmwares": [
+    {
+      "id": "troy/14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1",
+      "release": "troy-14.5.1-exp",
+      "board": "p4v1",
+      "label": {
+        "de": "WLED Shield ESP32-P4 V1, für Waveshare ESP32-P4-NANO, SEHR EXPERIMENTELL",
+        "en": "WLED Shield ESP32-P4 V1, used with waveshare ESP32-P4-NANO, HIGHLY EXPERIMENTAL"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Troys_experimental_fork_MM_14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Troys_experimental_fork_MM_14_5_1_WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Troys_experimental_fork_MM_14_5_1_WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1_noimprov.json"
+      }
+    },
+    {
+      "id": "troy/14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2",
+      "release": "troy-14.5.1-exp",
+      "board": "p4v2",
+      "label": {
+        "de": "WLED Shield ESP32-P4 V2, für Waveshare ESP32-P4-NANO, EXPERIMENTELL",
+        "en": "WLED Shield ESP32-P4 V2, used with waveshare ESP32-P4-NANO, EXPERIMENTAL"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Troys_experimental_fork_MM_14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Troys_experimental_fork_MM_14_5_1_WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Troys_experimental_fork_MM_14_5_1_WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/16.0.1/ESP32_audioreactive_ABCV73_qio",
+      "release": "wled-16.0.1-stable",
+      "board": "v73",
+      "label": {
+        "de": "WLED Controller mini V73, ESP32, 5–24 V, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller mini V73, ESP32, 5-24V, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_16.0.1/WLED_16.0.1_ESP32_audioreactive_ABCV73_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_audioreactive_ABCV73_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_audioreactive_ABCV73_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/16.0.1/ESP32_ETH_DMX_ABCV43_qio",
+      "release": "wled-16.0.1-stable",
+      "board": "v43",
+      "label": {
+        "de": "WLED Controller V43, ESP32, 5–24 V, Ethernet, DMX-Ausgang an GPIO 32",
+        "en": "WLED Controller V43, ESP32, 5-24V, Ethernet, DMX out on pin 32)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_16.0.1/WLED_16.0.1_ESP32_ETH_DMX_ABCV43_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_DMX_ABCV43_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_DMX_ABCV43_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/16.0.1/ESP32_ETH_audioreactive_ABCV43_qio",
+      "release": "wled-16.0.1-stable",
+      "board": "v43",
+      "label": {
+        "de": "WLED Controller V43, ESP32, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V43, ESP32, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_16.0.1/WLED_16.0.1_ESP32_ETH_audioreactive_ABCV43_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_audioreactive_ABCV43_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_audioreactive_ABCV43_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/16.0.1/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+      "release": "wled-16.0.1-stable",
+      "board": "v57",
+      "label": {
+        "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_16.0.1/WLED_16.0.1_ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/16.0.1/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio",
+      "release": "wled-16.0.1-stable",
+      "board": "v57",
+      "label": {
+        "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In), MultiRelay",
+        "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In), MultiRelay"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_16.0.1/WLED_16.0.1_ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_16_0_1_WLED_16.0.1_ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.4/ESP32_audioreactive_ABCV73_qio",
+      "release": "wled-0.15.4-stable",
+      "board": "v73",
+      "label": {
+        "de": "WLED Controller mini V73, ESP32, 5–24 V, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller mini V73, ESP32, 5-24V, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_0.15.4/WLED_0.15.4_ESP32_audioreactive_ABCV73_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_audioreactive_ABCV73_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_audioreactive_ABCV73_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.4/ESP32_ETH_audioreactive_ABCV43_qio",
+      "release": "wled-0.15.4-stable",
+      "board": "v43",
+      "label": {
+        "de": "WLED Controller V43, ESP32, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V43, ESP32, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_0.15.4/WLED_0.15.4_ESP32_ETH_audioreactive_ABCV43_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_ETH_audioreactive_ABCV43_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_ETH_audioreactive_ABCV43_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.4/ESP32_ETH_audioreactive_ABCV47_qio",
+      "release": "wled-0.15.4-stable",
+      "board": "v47",
+      "label": {
+        "de": "WLED Controller V47 mit iMOSFET-Schalter, ESP32, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V47 incl. iMOSFET switch, ESP32, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_0.15.4/WLED_0.15.4_ESP32_ETH_audioreactive_ABCV47_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_ETH_audioreactive_ABCV47_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_ETH_audioreactive_ABCV47_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.4/ESP32_ETH_audioreactive_ABCV57_8MB_qio",
+      "release": "wled-0.15.4-stable",
+      "board": "v57",
+      "label": {
+        "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V57 incl. iMOSFET switch, ESP32, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_0.15.4/WLED_0.15.4_ESP32_ETH_audioreactive_ABCV57_8MB_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_ETH_audioreactive_ABCV57_8MB_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_ETH_audioreactive_ABCV57_8MB_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.4/ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+      "release": "wled-0.15.4-stable",
+      "board": "v57",
+      "label": {
+        "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, OHNE Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, NO Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": {
+        "download": "/bin_dir/0_Recommended_for_ABC_WLED_Controllers/Standard_0.15.4/WLED_0.15.4_ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio.bin",
+        "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Standard_0_15_4_WLED_0.15.4_ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP8266",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (4 MB Flash: D1 mini u. a.)",
+        "en": "ESP8266 (4MB Flash: D1 mini etc.)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP8266.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP8266.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP8266_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP8266_160",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (4 MB Flash: D1 mini u. a., auf 160 MHz übertaktet)",
+        "en": "ESP8266 (4MB Flash: D1 mini etc., overclock to 160 MHz)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP8266_160.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP8266_160.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP8266_160_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP8266_compat",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (4 MB Flash: D1 mini u. a., COMPAT: besser für manche ESP8266-Boards)",
+        "en": "ESP8266 (4MB Flash: D1 mini etc., COMPAT: better for some ESP8266 boards)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP8266_compat.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP8266_compat.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP8266_compat_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32-C3",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32-C3 (4 MB Flash)",
+        "en": "ESP32-C3 (4MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32-C3.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-C3.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-C3_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32-S2",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32-S2 (4 MB Flash, mit Usermod Audio Reactive)",
+        "en": "ESP32-S2 (4MB Flash, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32-S2.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S2.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S2_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32-S3_16MB_opi",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32-S3 (16 MB Flash, OPI-Flash, mit Usermod Audio Reactive)",
+        "en": "ESP32-S3 (16MB Flash, OPI FLASH, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32-S3_16MB_opi.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S3_16MB_opi.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S3_16MB_opi_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32-S3_4M_qspi",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32-S3 (4 MB Flash, mit Usermod Audio Reactive)",
+        "en": "ESP32-S3 (4MB Flash, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32-S3_4M_qspi.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S3_4M_qspi.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S3_4M_qspi_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32-S3_8MB_opi",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32-S3 (8 MB Flash, OPI-Flash, mit Usermod Audio Reactive)",
+        "en": "ESP32-S3 (8MB Flash, OPI FLASH, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32-S3_8MB_opi.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S3_8MB_opi.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32-S3_8MB_opi_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive)",
+        "en": "ESP32 (4MB Flash, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32_V4",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, auf Basis von ESP-IDF V4)",
+        "en": "ESP32 (4MB Flash, with Audio reactive Usermod, ESPIDF V4 based)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32_V4.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32_V4.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32_V4_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.15.3/ESP32_Ethernet",
+      "release": "wled-0.15.3-stable",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, Ethernet, mit Usermod Audio Reactive)",
+        "en": "ESP32 (4MB Flash, Ethernet, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.15.3/WLED_0.15.3_ESP32_Ethernet.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32_Ethernet.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_15_3_WLED_0.15.3_ESP32_Ethernet_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP8266",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (4 MB Flash: D1 mini u. a.)",
+        "en": "ESP8266 (4MB Flash: D1 mini etc.)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP8266.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP8266.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP8266_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP02",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (2 MB Flash)",
+        "en": "ESP8266 (2MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP02.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP02.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP02_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP01",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (1 MB Flash)",
+        "en": "ESP8266 (1MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP01.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP01.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP01_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32-C3",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32-C3 (4 MB Flash)",
+        "en": "ESP32-C3 (4MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32-C3.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-C3.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-C3_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32-S2",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32-S2 (4 MB Flash)",
+        "en": "ESP32-S2 (4MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32-S2.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S2.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S2_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32-S3_16MB_OPI",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32-S3 (16 MB Flash, OPI-Flash)",
+        "en": "ESP32-S3 (16MB Flash, OPI FLASH)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32-S3_16MB_OPI.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_16MB_OPI.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_16MB_OPI_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32-S3_4MB",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32-S3 (4 MB Flash)",
+        "en": "ESP32-S3 (4MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32-S3_4MB.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_4MB.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_4MB_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32-S3_8MB",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32-S3 (8 MB Flash)",
+        "en": "ESP32-S3 (8MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32-S3_8MB.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_8MB.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_8MB_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32-S3_8MB_OPI",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32-S3 (8 MB Flash, OPI-Flash)",
+        "en": "ESP32-S3 (8MB Flash, OPI FLASH)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32-S3_8MB_OPI.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_8MB_OPI.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32-S3_8MB_OPI_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash)",
+        "en": "ESP32 (4MB Flash)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32_audioreactive",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive)",
+        "en": "ESP32 (4MB Flash, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32_audioreactive.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_audioreactive.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_audioreactive_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32_ETH_audioreactive",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, Ethernet, mit Usermod Audio Reactive)",
+        "en": "ESP32 (4MB Flash, Ethernet, with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32_ETH_audioreactive.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_ETH_audioreactive.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_ETH_audioreactive_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32_Ethernet",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, Ethernet)",
+        "en": "ESP32 (4MB Flash, Ethernet)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32_Ethernet.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_Ethernet.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_Ethernet_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32_Ethernet_Staircase",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, Ethernet, mit Usermod Animated Staircase)",
+        "en": "ESP32 (4MB Flash, Ethernet, Usermod Animated Staircase included)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32_Ethernet_Staircase.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_Ethernet_Staircase.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_Ethernet_Staircase_noimprov.json"
+      }
+    },
+    {
+      "id": "wled/0.14.4/ESP32_Ethernet_audioreactive_PIR_MULTIRELAY",
+      "release": "wled-0.14.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, Ethernet, mit Usermods PIR, Multirelay und Audio Reactive)",
+        "en": "ESP32 (4MB Flash, Ethernet, PIR Usermod incl., Multirelay Usermod incl., with Audio reactive Usermod)"
+      },
+      "legacy": {
+        "download": "/bin_dir/1_Standard_version/0.14.4/WLED_0.14.4_ESP32_Ethernet_audioreactive_PIR_MULTIRELAY.bin",
+        "manifest": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_Ethernet_audioreactive_PIR_MULTIRELAY.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Standard_version_0_14_4_WLED_0.14.4_ESP32_Ethernet_audioreactive_PIR_MULTIRELAY_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_M",
+      "release": "sr-0.13.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, M: Alexa/MQTT/Loxone deaktiviert, IR aktiviert, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+        "en": "ESP32 (4MB Flash, M: Alexa/MQTT/Loxone disabled, IR enabled, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.4/WLEDSR_0.13.4_esp32_4MB_M.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_M.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_M_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_S",
+      "release": "sr-0.13.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, S: Alexa/Infrarot/MQTT/Loxone deaktiviert, keine Usermods)",
+        "en": "ESP32 (4MB Flash, S: Alexa/Infrared/MQTT/Loxone disabled, no Usermods included)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.4/WLEDSR_0.13.4_esp32_4MB_S.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_S.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_S_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_S_debug",
+      "release": "sr-0.13.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, S: Alexa/Infrarot/MQTT/Loxone deaktiviert, keine Usermods, DEBUG aktiviert)",
+        "en": "ESP32 (4MB Flash, S: Alexa/Infrared/MQTT/Loxone disabled, no Usermods included, DEBUG enabled)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.4/WLEDSR_0.13.4_esp32_4MB_S_debug.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_S_debug.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_S_debug_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_S_micdebug",
+      "release": "sr-0.13.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, S: Alexa/Infrarot/MQTT/Loxone deaktiviert, keine Usermods, Mikrofon-Debug aktiviert)",
+        "en": "ESP32 (4MB Flash, S: Alexa/Infrared/MQTT/Loxone disabled, no Usermods included, Microphone debug enabled)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.4/WLEDSR_0.13.4_esp32_4MB_S_micdebug.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_S_micdebug.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_S_micdebug_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_Mext",
+      "release": "sr-0.13.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, M++: Ethernet, Alexa/Infrarot/MQTT/Loxone aktiviert, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+        "en": "ESP32 (4MB Flash, M++: Ethernet, Alexa/Infrared/MQTT/Loxone enabled, Usermods: Temp, AutoSave, 4-L Display, Rotary encoder)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.4/WLEDSR_0.13.4_esp32_4MB_Mext.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_Mext.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_Mext_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_Sext",
+      "release": "sr-0.13.4-old",
+      "board": null,
+      "label": {
+        "de": "ESP32 (4 MB Flash, S++: Ethernet, Alexa/Infrarot/MQTT/Loxone aktiviert)",
+        "en": "ESP32 (4MB Flash, S++: Ethernet, Alexa/Infrared/MQTT/Loxone enabled)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.4/WLEDSR_0.13.4_esp32_4MB_Sext.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_Sext.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_4_WLEDSR_0.13.4_esp32_4MB_Sext_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.0_beta_3/SR_ESP8266_4MB_13b3_withAlexa",
+      "release": "sr-0.13.0-beta-3-old",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (4 MB Flash: D1 mini u. a., Alexa aktiviert)",
+        "en": "ESP8266 (4MB Flash: D1 mini etc., Alexa enabled)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.0_beta_3/SR_ESP8266_4MB_13b3_withAlexa.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_0_beta_3_SR_ESP8266_4MB_13b3_withAlexa.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_0_beta_3_SR_ESP8266_4MB_13b3_withAlexa_noimprov.json"
+      }
+    },
+    {
+      "id": "sr/0.13.0_beta_3/SR_ESP8266_2MB_13b3_withAlexa",
+      "release": "sr-0.13.0-beta-3-old",
+      "board": null,
+      "label": {
+        "de": "ESP8266 (2 MB Flash, Alexa aktiviert)",
+        "en": "ESP8266 (2MB Flash, Alexa enabled)"
+      },
+      "legacy": {
+        "download": "/bin_dir/2_Sound_reactive_version/0.13.0_beta_3/SR_ESP8266_2MB_13b3_withAlexa.bin",
+        "manifest": "/manifest_dir/manifest_Sound_reactive_version_0_13_0_beta_3_SR_ESP8266_2MB_13b3_withAlexa.json",
+        "manifest_noimprov": "/manifest_dir/manifest_Sound_reactive_version_0_13_0_beta_3_SR_ESP8266_2MB_13b3_withAlexa_noimprov.json"
+      }
+    }
+  ]
+}

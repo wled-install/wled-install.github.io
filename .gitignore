@@ -1,0 +1,10 @@
+.firmware-out/
+.lighthouseci/
+dist/
+node_modules/
+playwright-report/
+test-results/
+.nightly/
+nightly-assets/
+zips/
+release-assets/

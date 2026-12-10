@@ -1,0 +1,4507 @@
+{
+ "generated": "2026-11-28T12:55:56.552Z",
+ "firmwares": {
+  "troy/14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1",
+   "product_name": null,
+   "version": "14.5.1",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-P4",
+   "flash": {
+    "size_mb": 16,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "0xf"
+   },
+   "idf": "v5.5.1-1-g129cd0d247-dirty",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 8192,
+     "size": 22816,
+     "sha256": "03a026f4719432fe468f2e7d3b2cd406782c555b7c42ad5b52a15e265fc312b7"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 2495472,
+     "sha256": "a5a1efa4798eb6d8abf700968f31f3781c26e0b0edf24f300bd3616c5859c7e3"
+    }
+   ]
+  },
+  "troy/14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2",
+   "product_name": null,
+   "version": "14.5.1",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-P4",
+   "flash": {
+    "size_mb": 16,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "0xf"
+   },
+   "idf": "v5.5.1-1-g129cd0d247",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 8192,
+     "size": 22816,
+     "sha256": "03a026f4719432fe468f2e7d3b2cd406782c555b7c42ad5b52a15e265fc312b7"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 2321312,
+     "sha256": "00ec43417a011a005558942bca02eb1cfcaff1dc812631667192a21735d7048f"
+    }
+   ]
+  },
+  "wled/16.0.1/ESP32_audioreactive_ABCV73_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_audioreactive_ABCV73_qio",
+   "product_name": null,
+   "version": "16.0.1",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17344,
+     "sha256": "6a7c18dc65ea9d1db80ec00ca29a5b2fa7a22ea54139223d5f98bc4805e4ccd0"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1303952,
+     "sha256": "d0fa1ccdbf0216c1e96cd2493c9bc0a74261c2d133045f6a00105c8e980b2a79"
+    }
+   ]
+  },
+  "wled/16.0.1/ESP32_ETH_DMX_ABCV43_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_DMX_ABCV43_qio",
+   "product_name": null,
+   "version": "16.0.1",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17344,
+     "sha256": "6a7c18dc65ea9d1db80ec00ca29a5b2fa7a22ea54139223d5f98bc4805e4ccd0"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1313664,
+     "sha256": "b5d99dd4549b3178987874d393a5d7986332fc8530214539f2d2e60e386c5f9f"
+    }
+   ]
+  },
+  "wled/16.0.1/ESP32_ETH_audioreactive_ABCV43_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_audioreactive_ABCV43_qio",
+   "product_name": null,
+   "version": "16.0.1",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17344,
+     "sha256": "6a7c18dc65ea9d1db80ec00ca29a5b2fa7a22ea54139223d5f98bc4805e4ccd0"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1308384,
+     "sha256": "1e9d9e4dcf132e9a87def9bf1ec681a1b93e263e50a2b586ed849fe654651880"
+    }
+   ]
+  },
+  "wled/16.0.1/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+   "product_name": null,
+   "version": "16.0.1",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17328,
+     "sha256": "29dfe2edd671ca45a1b6bc678b1b0273c35f5fc187ee097f07cf1b823ef7b9b5"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "e8aa17f1c41de77622bf54b393d470f9d01163e66852709f9573e425f9cc6eb8"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1308752,
+     "sha256": "6403b452120e3158f02a4b425d50064ea2d6c39b7723cabca50621ba9082d7f0"
+    }
+   ]
+  },
+  "wled/16.0.1/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio",
+   "product_name": null,
+   "version": "16.0.1",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [
+    "multi_relay"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17328,
+     "sha256": "29dfe2edd671ca45a1b6bc678b1b0273c35f5fc187ee097f07cf1b823ef7b9b5"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "e8aa17f1c41de77622bf54b393d470f9d01163e66852709f9573e425f9cc6eb8"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1316368,
+     "sha256": "eadbbb6b576e7a8238088489441e6f2870703348c136d2862f35679566f8b6aa"
+    }
+   ]
+  },
+  "wled/0.15.4/ESP32_audioreactive_ABCV73_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_audioreactive_ABCV73_qio",
+   "product_name": null,
+   "version": "0.15.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "qio",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1366576,
+     "sha256": "968a55a7abcda399526d5950ecb4f437f57599d512a9e2f36bf715f036352949"
+    }
+   ]
+  },
+  "wled/0.15.4/ESP32_ETH_audioreactive_ABCV43_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_audioreactive_ABCV43_qio",
+   "product_name": null,
+   "version": "0.15.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "qio",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1362416,
+     "sha256": "bec83f4a7d781a4d0b5857e359c1fff5e05d9582d0c830661473740fb3272573"
+    }
+   ]
+  },
+  "wled/0.15.4/ESP32_ETH_audioreactive_ABCV47_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_audioreactive_ABCV47_qio",
+   "product_name": null,
+   "version": "0.15.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "qio",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1362416,
+     "sha256": "b4e341c23ca99433f4893fe26862f908ae7184a7d1246d58d74d537dd430196c"
+    }
+   ]
+  },
+  "wled/0.15.4/ESP32_ETH_audioreactive_ABCV57_8MB_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_audioreactive_ABCV57_8MB_qio",
+   "product_name": null,
+   "version": "0.15.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "qio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17328,
+     "sha256": "29dfe2edd671ca45a1b6bc678b1b0273c35f5fc187ee097f07cf1b823ef7b9b5"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "e8aa17f1c41de77622bf54b393d470f9d01163e66852709f9573e425f9cc6eb8"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1362416,
+     "sha256": "224ea6ae9eb1c55a392aa98d816db1221b70afe2edcb1dcb49013f376ec6a460"
+    }
+   ]
+  },
+  "wled/0.15.4/ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+   "product_name": null,
+   "version": "0.15.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17328,
+     "sha256": "29dfe2edd671ca45a1b6bc678b1b0273c35f5fc187ee097f07cf1b823ef7b9b5"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "e8aa17f1c41de77622bf54b393d470f9d01163e66852709f9573e425f9cc6eb8"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1529424,
+     "sha256": "4763321efd21e0640519b2b7787353bffadd2d5c50c1707c0eda03869359132e"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP8266": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP8266",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 900336,
+     "sha256": "50b74440eb138e9dc0b5b0a30208a2111d14979b20d5fb292da661f68945eb4f"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP8266_160": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP8266_160",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 907216,
+     "sha256": "c29e1fd5e70cdbd9db6d91a478ef8ab66a5ffb524dc0bf98a683a83f14881069"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP8266_compat": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP8266_compat",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 898688,
+     "sha256": "4d5eb17f18d9bd6c3e1b018a83a761396d6d5975dc7966492c218702ab33fe3d"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32-C3": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-C3",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-C3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 12144,
+     "sha256": "6de5c03ee90ec5a835ee1c46346e74c269fde0635c1ef53056ae42e5de892797"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1549680,
+     "sha256": "74eb2f939b5b23cdb8edd3f9894b5387d2d7882fee681680a2b0f8bbfc96e5e9"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32-S2": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S2",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S2",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 13024,
+     "sha256": "c1d79adb72e1df9fd38cbe9e6d0a1723c07c5c31e16ed43df0117abf306d95c9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1471040,
+     "sha256": "6edc8ca082495a5aa55f839de9dbad341aaadced473c7a027a84a1a7a2e390b8"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32-S3_16MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S3_16MB_opi",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 16,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 14768,
+     "sha256": "1d7b896759d84bbb618c066da63066287ec97f0937e11e9daa5706c4b0d8b6ef"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1461104,
+     "sha256": "776e4e7962e9a3b08934061d7659978e191c3c787da781351c91ded34b203579"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32-S3_4M_qspi": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S3_4M_qspi",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 15040,
+     "sha256": "d186f63a1e5c925ad11c166ff34aaaa57dacb4294196599bcb2df17f71a928f9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1459696,
+     "sha256": "676ec6e15991d894468c161d15dedd8d1f5fefd0deb6f1fd7acae7092257ebc5"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32-S3_8MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S3_8MB_opi",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 14768,
+     "sha256": "1d7b896759d84bbb618c066da63066287ec97f0937e11e9daa5706c4b0d8b6ef"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1461104,
+     "sha256": "bd2cb8a8a37e206dca84c40c271a864f571df5b69e62dc02b6d5cda3504413c5"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1365744,
+     "sha256": "76cdbfb8b13a818b266df937d346b7f5534b0d115be3c537ec1fb12ab0515468"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32_V4": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_V4",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1533216,
+     "sha256": "b3362dd7269ad91e8bd410bc8d41caca8919ed592aedff682e59a85034ba2dba"
+    }
+   ]
+  },
+  "wled/0.15.3/ESP32_Ethernet": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_Ethernet",
+   "product_name": null,
+   "version": "0.15.3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1376112,
+     "sha256": "9af53a83d05e6ef8732105a65249c02c707e81ec958df20c0b9b31fe2c27ecef"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP8266": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP8266",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 871200,
+     "sha256": "7a69f06a22bed85129e7fffb797a136ae5cc97cc691ad76dd2175dc67b67ed80"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP02": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP02",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 2,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 871200,
+     "sha256": "b40b03133f261d24984c5c04a8879961c41712c3efa7497687a4167d993f74d2"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP01": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP01",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 1,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 857632,
+     "sha256": "798306251480721c9c5a6a8229ab641a6035d1f9e1e47ecd8c3797cafe225c16"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32-C3": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-C3",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-C3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "80m"
+   },
+   "idf": "v4.4.3",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 12144,
+     "sha256": "6de5c03ee90ec5a835ee1c46346e74c269fde0635c1ef53056ae42e5de892797"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1503808,
+     "sha256": "7ed822a9d8abd66208d4608c12b4850df963d91540c90e9f26ce84807a4ba835"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32-S2": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S2",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S2",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "80m"
+   },
+   "idf": "v4.4.3",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 13024,
+     "sha256": "c1d79adb72e1df9fd38cbe9e6d0a1723c07c5c31e16ed43df0117abf306d95c9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1381520,
+     "sha256": "ee9759d377e3e829b342d952992d3c4032a3df3e87a20028f44bf6525b4d2651"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32-S3_16MB_OPI": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S3_16MB_OPI",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 16,
+    "min_mb": 8,
+    "mode": "qio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.3",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 14768,
+     "sha256": "1d7b896759d84bbb618c066da63066287ec97f0937e11e9daa5706c4b0d8b6ef"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1366848,
+     "sha256": "a2968e9406787c490973dc2503a1082d5b8e01010be9411b67072bb8fe0f2eac"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32-S3_4MB": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S3_4MB",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "qio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.3",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 15040,
+     "sha256": "d186f63a1e5c925ad11c166ff34aaaa57dacb4294196599bcb2df17f71a928f9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1367632,
+     "sha256": "4a8240212069426d09877b8821115febfbea2a14012e721aee81d731a30cf592"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32-S3_8MB": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S3_8MB",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "qio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.3",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 15040,
+     "sha256": "d186f63a1e5c925ad11c166ff34aaaa57dacb4294196599bcb2df17f71a928f9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1368080,
+     "sha256": "e590cba953591a9e9ca873949dc73bb10f78bbae69947fcc4ca2f0508b69e745"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32-S3_8MB_OPI": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32-S3_8MB_OPI",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "qio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.3",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 14768,
+     "sha256": "1d7b896759d84bbb618c066da63066287ec97f0937e11e9daa5706c4b0d8b6ef"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1366848,
+     "sha256": "8fae8f4264bb219826ffc058d57f240f5c2133722b382463d0acdeafa248f254"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1284976,
+     "sha256": "c3b499af95e9818b97db000afe6fb948d43005ca513a959edaf39aff7356564c"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32_audioreactive": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_audioreactive",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1323584,
+     "sha256": "aef7f16b6f62e3718b4442097f53af3a96e6eb62d98e639437d4c129484ccee0"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32_ETH_audioreactive": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_ETH_audioreactive",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1330224,
+     "sha256": "6eae412e4979f6f7b0c122ce55da6c8886f26f00141dc10c3d1e534be5ed00fb"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32_Ethernet": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_Ethernet",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1291872,
+     "sha256": "ce072888b1d37473bdc3c9682ef1eb9d0a883df2479e180fc9e8f4d3d16c61fe"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32_Ethernet_Staircase": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_Ethernet_Staircase",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1297392,
+     "sha256": "404bbeb262cd3e480678f686b0c50d5a1b0bb1364d3632a3e8e752d3ec544a8c"
+    }
+   ]
+  },
+  "wled/0.14.4/ESP32_Ethernet_audioreactive_PIR_MULTIRELAY": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "ESP32_Ethernet_audioreactive_PIR_MULTIRELAY",
+   "product_name": null,
+   "version": "0.14.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [
+    "multi_relay"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1346832,
+     "sha256": "6515dbdc169132e9a69ba38a2cac26aef7381416b3162e42dd985a1328e8d391"
+    }
+   ]
+  },
+  "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_M": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLEDSR_0.13.4_esp32_4MB_M",
+   "product_name": null,
+   "version": "0.13.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1350992,
+     "sha256": "8056d639df90288383758a42556169c1012d50e23eb9d57e88e5890731ec9702"
+    }
+   ]
+  },
+  "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_S": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLEDSR_0.13.4_esp32_4MB_S",
+   "product_name": null,
+   "version": "0.13.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1284464,
+     "sha256": "4711a8b0deed31b270f357e268e6512145de8d8af80fd67f098cf41cdbc378e7"
+    }
+   ]
+  },
+  "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_S_debug": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLEDSR_0.13.4_esp32_4MB_S_debug",
+   "product_name": null,
+   "version": "0.13.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1291056,
+     "sha256": "92ea18d7ac58893e0c260306f0e7bf2e70f8f499e72cbd1d4f56dc2617870631"
+    }
+   ]
+  },
+  "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_S_micdebug": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLEDSR_0.13.4_esp32_4MB_S_micdebug",
+   "product_name": null,
+   "version": "0.13.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1285056,
+     "sha256": "d7aa96bd231ab505297ec91f8bb8e0b46c052ba29928ee9544631cab6bcb2b5e"
+    }
+   ]
+  },
+  "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_Mext": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLEDSR_0.13.4_esp32_4MB_Mext",
+   "product_name": null,
+   "version": "0.13.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1401664,
+     "sha256": "f45af679781a610d5a5c2fd2278deaf4877834fcd57243ba33e90c9b7ae29f25"
+    }
+   ]
+  },
+  "sr/0.13.4/WLEDSR_0.13.4_esp32_4MB_Sext": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "WLEDSR_0.13.4_esp32_4MB_Sext",
+   "product_name": null,
+   "version": "0.13.4",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1356832,
+     "sha256": "3cc59883fb216460ea37934f10f4bcb4a310f7a5755f77467595b594cf82186f"
+    }
+   ]
+  },
+  "sr/0.13.0_beta_3/SR_ESP8266_4MB_13b3_withAlexa": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "SR_ESP8266_4MB_13b3_withAlexa",
+   "product_name": null,
+   "version": "0.13.0 beta 3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 685552,
+     "sha256": "6ed6baed782ea721d54f787acfaaa1821efb7383b662e8e7e397614660ceb052"
+    }
+   ]
+  },
+  "sr/0.13.0_beta_3/SR_ESP8266_2MB_13b3_withAlexa": {
+   "schema": 1,
+   "source": "manual",
+   "env": null,
+   "release_name": "SR_ESP8266_2MB_13b3_withAlexa",
+   "product_name": null,
+   "version": "0.13.0 beta 3",
+   "repo": null,
+   "branch": null,
+   "commit": null,
+   "built_at": null,
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 2,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 685552,
+     "sha256": "42c8d346eb988586e08656651a463b78f0a5b0b2ace1e0f882bc7e002915c924"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP8266": {
+   "schema": 1,
+   "source": "manual",
+   "env": "nodemcuv2",
+   "release_name": "ESP8266",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 935744,
+     "sha256": "8709d5c3f0f87dd90f13ad06054a41899eb812f0ce1aa6a6f29cb61856a7c0db"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP8266_160": {
+   "schema": 1,
+   "source": "manual",
+   "env": "nodemcuv2_160",
+   "release_name": "ESP8266_160",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 935776,
+     "sha256": "82b9ebc718c6262ed26ee567f49c432a01cc117ab617ba54dbfedae9c4b9c183"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP8266_compat": {
+   "schema": 1,
+   "source": "manual",
+   "env": "nodemcuv2_compat",
+   "release_name": "ESP8266_compat",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 935056,
+     "sha256": "9a46b608b852e5f8871055f75dc00391dfadd99dbc6685aa6fb2008eae86c485"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32-C3": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32c3dev",
+   "release_name": "ESP32-C3",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-C3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 11296,
+     "sha256": "1f62e0fb5e11e40573e9850071db04f6fd35bf4093b0b64f770d8d07e4156bc6"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1273136,
+     "sha256": "1172e8533e980a86a81b8e0c5fe63e516110a03030337c5ae0cec4a859993dd3"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32-S2": {
+   "schema": 1,
+   "source": "manual",
+   "env": "lolin_s2_mini",
+   "release_name": "ESP32-S2",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S2",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 13552,
+     "sha256": "b6572e5714c3637f630783d63a0ad92f858e96a909d6d4c9b897ab202a86ae60"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1242864,
+     "sha256": "029c314194330d63e9549b61bc6eea879ad9696ccb432ff59ad57dca26cc054e"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32-S3_16MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3dev_16MB_opi",
+   "release_name": "ESP32-S3_16MB_opi",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 16,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 13712,
+     "sha256": "8bcd50c230af96541215ae659b1cb6ceb9e8d6443e81c526b2490ac7d70ef86b"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1235168,
+     "sha256": "8f30edbf245432fa7aca0aa0b9ef2a566cd6cd68a4d7a97d5d451fadd8d49a97"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32-S3_4M_qspi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3_4M_qspi",
+   "release_name": "ESP32-S3_4M_qspi",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 13712,
+     "sha256": "bd91b27b81cc8f8c24d8caa317b3359af42ea0265738e9c93b3701013f135d52"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1233488,
+     "sha256": "145a9a1513be5fe34947a48b1395f4a9b468b2586326a0aca10116c8aa0fcd8e"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32-S3_8MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3dev_8MB_opi",
+   "release_name": "ESP32-S3_8MB_opi",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 13712,
+     "sha256": "8bcd50c230af96541215ae659b1cb6ceb9e8d6443e81c526b2490ac7d70ef86b"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1235168,
+     "sha256": "b21e93679a9f9948ce43984a6e5f50a0872dcd1ca42b29f62f7de656eb56fc81"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32dev",
+   "release_name": "ESP32",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1307264,
+     "sha256": "79ea0ff11a13cb8e97d7d532014c69472d21cefde25ffa363e79fe66d0467294"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32_WROVER": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_wrover",
+   "release_name": "ESP32_WROVER",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "982bbcadb2bf3e0e50ce039eef3148025a39e525a9649a24828ebbd5a1396c69"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1342688,
+     "sha256": "e5a74ab359d4cc719a5d1b94b638093c7b1230b08d0413d988edb1cafac78804"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32_Ethernet": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_eth",
+   "release_name": "ESP32_Ethernet",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1326144,
+     "sha256": "4a7ba58cf88864f8f81f2a1a1e6abec47a9ce5af8dcab2c739b3f6b2d95a313d"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32dev_ETH_ABCV57_PSRAM2MB_8MB_qio",
+   "release_name": "ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17328,
+     "sha256": "29dfe2edd671ca45a1b6bc678b1b0273c35f5fc187ee097f07cf1b823ef7b9b5"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "e8aa17f1c41de77622bf54b393d470f9d01163e66852709f9573e425f9cc6eb8"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1346672,
+     "sha256": "4c8c85fead6bc06a49fd1a7329e094e2e6be8b9158799a145b86411aac4e583f"
+    }
+   ]
+  },
+  "wled/16.1.0-dev/ESP32C3_4MB_ARE": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32c3dev_ARE",
+   "release_name": "ESP32C3_4MB_ARE",
+   "product_name": null,
+   "version": "16.1.0-dev",
+   "repo": null,
+   "branch": "16_x",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-C3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 11296,
+     "sha256": "1f62e0fb5e11e40573e9850071db04f6fd35bf4093b0b64f770d8d07e4156bc6"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1275920,
+     "sha256": "d03489525f629078d340825e5f19ce6f559d4071c4f77c835e19f99de883a4f9"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP8266": {
+   "schema": 1,
+   "source": "manual",
+   "env": "nodemcuv2",
+   "release_name": "ESP8266",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 932640,
+     "sha256": "267af7f3ff56575946415d15d0c1318e93259824f46a875322841e1f42321e08"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP8266_160": {
+   "schema": 1,
+   "source": "manual",
+   "env": "nodemcuv2_160",
+   "release_name": "ESP8266_160",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 932672,
+     "sha256": "4049f5eaf6f5121d069bad399cfbd17000bf5308db75765b15334114691c969b"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP8266_compat": {
+   "schema": 1,
+   "source": "manual",
+   "env": "nodemcuv2_compat",
+   "release_name": "ESP8266_compat",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP8266",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": null,
+    "mode": "dout",
+    "freq": "40m"
+   },
+   "idf": null,
+   "features": [],
+   "app_offset": 0,
+   "parts": [
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 0,
+     "size": 931968,
+     "sha256": "0358e1a842332eaffea596ff349ccc6b7acf23482753969ba421ea9c51a132b9"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32-C3": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32c3dev",
+   "release_name": "ESP32-C3",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-C3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 11296,
+     "sha256": "1f62e0fb5e11e40573e9850071db04f6fd35bf4093b0b64f770d8d07e4156bc6"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1320560,
+     "sha256": "4d96b3f25ef2d590fa3e35d0c874925ddf9f68557d5be8121fd514a18621f9b5"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32-S2": {
+   "schema": 1,
+   "source": "manual",
+   "env": "lolin_s2_mini",
+   "release_name": "ESP32-S2",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S2",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 13552,
+     "sha256": "b6572e5714c3637f630783d63a0ad92f858e96a909d6d4c9b897ab202a86ae60"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1317152,
+     "sha256": "3aceee640dc7ce322416e403d58f92cae5921545d5d48bdc0319e54be7119b0f"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32-S3_16MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3dev_16MB_opi",
+   "release_name": "ESP32-S3_16MB_opi",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 16,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 13712,
+     "sha256": "8bcd50c230af96541215ae659b1cb6ceb9e8d6443e81c526b2490ac7d70ef86b"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1276720,
+     "sha256": "866fec9b1ae45cfb9cefcad9e8dbf3f2f01405d2b5fdc928bc5bcc0f49766c7e"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32-S3_4M_qspi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3_4M_qspi",
+   "release_name": "ESP32-S3_4M_qspi",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 13712,
+     "sha256": "bd91b27b81cc8f8c24d8caa317b3359af42ea0265738e9c93b3701013f135d52"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1274080,
+     "sha256": "3f74c77560d853756ee293e2642c80800680cea9a32d84a883c6b69e8c79163d"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32-S3_8MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3dev_8MB_opi",
+   "release_name": "ESP32-S3_8MB_opi",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 13712,
+     "sha256": "8bcd50c230af96541215ae659b1cb6ceb9e8d6443e81c526b2490ac7d70ef86b"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1276720,
+     "sha256": "844d3b958e8547a18bdeb63bbb657f39b1fd3a75265a874e527f4c9a202148b0"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32dev",
+   "release_name": "ESP32",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1335024,
+     "sha256": "53ce94fbc65e2bbc5720679f39cd1ef3236358c7d6026d4904358cf003661b31"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32_WROVER": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_wrover",
+   "release_name": "ESP32_WROVER",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "982bbcadb2bf3e0e50ce039eef3148025a39e525a9649a24828ebbd5a1396c69"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1341952,
+     "sha256": "d0b2194eaa382137246dff112096573e6d0d892647397c51c5aa3b5b00fd19e2"
+    }
+   ]
+  },
+  "wled/17.0.0-devV5/ESP32_Ethernet": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_eth",
+   "release_name": "ESP32_Ethernet",
+   "product_name": null,
+   "version": "17.0.0-devV5",
+   "repo": null,
+   "branch": "main",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "5.5.4.260407",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1357648,
+     "sha256": "1334dddc344d91bc46e235012a38a318fa8452894cc59b2bf66db558f8eb3204"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32S3_8MB_M": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32S3_8MB_M",
+   "release_name": "esp32S3_8MB_M",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 15040,
+     "sha256": "d186f63a1e5c925ad11c166ff34aaaa57dacb4294196599bcb2df17f71a928f9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1694048,
+     "sha256": "a68e2af924f898018b7c75a07593f9ecec6bba38a8452ffd881da0a3176aa564"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32_4MB_M": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_4MB_M",
+   "release_name": "esp32_4MB_M",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1545408,
+     "sha256": "7d82eaa294e354be96e5b9b57e491350088876c3ec26421ca92dfba8a3fcd3fe"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32_4MB_S": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_4MB_S",
+   "release_name": "esp32_4MB_S",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1553472,
+     "sha256": "7f06a1eb873a235489ff3de72d87601f9c65dac6e8943639dfc1453199d4a56e"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32_4MB_V4_M": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_4MB_V4_M",
+   "release_name": "esp32_4MB_V4_M",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "982bbcadb2bf3e0e50ce039eef3148025a39e525a9649a24828ebbd5a1396c69"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1492000,
+     "sha256": "d4a7629d23c02b71d3f848eb0c197e1217040494d68d06c2f57b4048b6603435"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32_4MB_V4_S": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_4MB_V4_S",
+   "release_name": "esp32_4MB_V4_S",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v4.4.4",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "982bbcadb2bf3e0e50ce039eef3148025a39e525a9649a24828ebbd5a1396c69"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1555952,
+     "sha256": "3a75f49c05861873bbd864937837034fbc8e42730774d0bc8d56d0fb5f538236"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32_4MB_XL": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_4MB_XL",
+   "release_name": "esp32_4MB_XL",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "v3.3.6-16-gcc5440f6a2",
+   "features": [
+    "multi_relay"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "f26d55c34a06f24ed917555cc4608a87f7c2300a6a71e20153d6dd43816e2f18"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1643136,
+     "sha256": "7f50cf446b9faa356fee5660a7d4a8300733ecbe1af863a29ef4840f3f693dc5"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32c3dev_4MB_M": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32c3dev_4MB_M",
+   "release_name": "esp32c3dev_4MB_M",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32-C3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 12144,
+     "sha256": "6de5c03ee90ec5a835ee1c46346e74c269fde0635c1ef53056ae42e5de892797"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "982bbcadb2bf3e0e50ce039eef3148025a39e525a9649a24828ebbd5a1396c69"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1329776,
+     "sha256": "427060718e9fadf532a4b0fc3db113caf692f0ec8164689ed2fc0b1090c1fed2"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32s2_4MB_M": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s2_PSRAM_M",
+   "release_name": "esp32s2_4MB_M",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32-S2",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 13024,
+     "sha256": "c1d79adb72e1df9fd38cbe9e6d0a1723c07c5c31e16ed43df0117abf306d95c9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "982bbcadb2bf3e0e50ce039eef3148025a39e525a9649a24828ebbd5a1396c69"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1414400,
+     "sha256": "99f2d877f5edcd75bb2abcd949f3706be641f26e5c24141089ce81d362cc4da9"
+    }
+   ]
+  },
+  "mm/14.7.3-mdev/esp32s2_4MB_S": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s2_PSRAM_S",
+   "release_name": "esp32s2_4MB_S",
+   "product_name": null,
+   "version": "14.7.3-mdev",
+   "repo": null,
+   "branch": "mdev",
+   "commit": null,
+   "built_at": "2026-11-24T00:00:00Z",
+   "chip": "ESP32-S2",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 13024,
+     "sha256": "c1d79adb72e1df9fd38cbe9e6d0a1723c07c5c31e16ed43df0117abf306d95c9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1313152,
+     "sha256": "4b05cb9543e5a22594cbe8e5ce6a387d4db05f0b5b3c0a0285c91fda35a0047c"
+    }
+   ]
+  },
+  "blaz/0.15.3-b2/ESP32-S3_16MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3dev_16MB_opi",
+   "release_name": "ESP32-S3_16MB_opi",
+   "product_name": null,
+   "version": "0.15.3-b2",
+   "repo": null,
+   "branch": "dev",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 16,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 14768,
+     "sha256": "1d7b896759d84bbb618c066da63066287ec97f0937e11e9daa5706c4b0d8b6ef"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1233856,
+     "sha256": "ab4f70da506b35055a1c5a64fbdb87d289e1e5c1430d62538e467863a0d47b88"
+    }
+   ]
+  },
+  "blaz/0.15.3-b2/ESP32-S3_4M_qspi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3_4M_qspi",
+   "release_name": "ESP32-S3_4M_qspi",
+   "product_name": null,
+   "version": "0.15.3-b2",
+   "repo": null,
+   "branch": "dev",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 15040,
+     "sha256": "d186f63a1e5c925ad11c166ff34aaaa57dacb4294196599bcb2df17f71a928f9"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1232144,
+     "sha256": "9c5d0dbbcf3f5e60b50cfcfa523a6452e2130de7cdc9b709402b24a4cb1cf972"
+    }
+   ]
+  },
+  "blaz/0.15.3-b2/ESP32-S3_8MB_opi": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32s3dev_8MB_opi",
+   "release_name": "ESP32-S3_8MB_opi",
+   "product_name": null,
+   "version": "0.15.3-b2",
+   "repo": null,
+   "branch": "dev",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32-S3",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 0,
+     "size": 14768,
+     "sha256": "1d7b896759d84bbb618c066da63066287ec97f0937e11e9daa5706c4b0d8b6ef"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "2d0240cf795ba61dc38af4d455db9ad8bbc48243e9684cc39db088528785f6c5"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1233856,
+     "sha256": "ceae5da07cbef9f6f0f450599d8de921aac64e00df4846b253ab665f9c67744c"
+    }
+   ]
+  },
+  "blaz/0.15.3-b2/ESP32": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32dev",
+   "release_name": "ESP32",
+   "product_name": null,
+   "version": "0.15.3-b2",
+   "repo": null,
+   "branch": "dev",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1303968,
+     "sha256": "68c208326508977efd85c72fbb9af88b49abb83e507c0e24c7914f0d074c0579"
+    }
+   ]
+  },
+  "blaz/0.15.3-b2/ESP32_WROVER": {
+   "schema": 1,
+   "source": "manual",
+   "env": "esp32_wrover",
+   "release_name": "ESP32_WROVER",
+   "product_name": null,
+   "version": "0.15.3-b2",
+   "repo": null,
+   "branch": "dev",
+   "commit": null,
+   "built_at": "2026-11-25T00:00:00Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "features": [],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17760,
+     "sha256": "66f1b0d3c8f310ca322e0539df6e16cef1a941ffd036f822d63139a16ecfd015"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "982bbcadb2bf3e0e50ce039eef3148025a39e525a9649a24828ebbd5a1396c69"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1339872,
+     "sha256": "f6a747c16a9f1760559c65bef5b15adfb0b83876236ee818f88420eeeb089202"
+    }
+   ]
+  }
+ },
+ "nightly": {
+  "releases": [
+   {
+    "id": "wled-16x-nightly",
+    "line": "wled",
+    "version": "16.1.0-dev",
+    "channel": "nightly",
+    "date": "2026-11-25",
+    "note": null
+   },
+   {
+    "id": "wled-main-nightly",
+    "line": "wled",
+    "version": "17.0.0-devV5",
+    "channel": "nightly",
+    "date": "2026-11-25",
+    "note": null
+   },
+   {
+    "id": "mm-mdev-nightly",
+    "line": "mm",
+    "version": "14.7.3-mdev",
+    "channel": "nightly",
+    "date": "2026-11-24",
+    "note": null
+   },
+   {
+    "id": "blaz-dev-nightly",
+    "line": "blaz",
+    "version": "0.15.3-b2",
+    "channel": "nightly",
+    "date": "2026-11-25",
+    "note": null
+   }
+  ],
+  "firmwares": [
+   {
+    "id": "wled/16.1.0-dev/ESP8266",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP8266 (4 MB Flash: D1 mini u. a.)",
+     "en": "ESP8266 (4MB Flash: D1 mini etc.)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP8266_160",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP8266 (4 MB Flash: D1 mini u. a., auf 160 MHz übertaktet)",
+     "en": "ESP8266 (4MB Flash: D1 mini etc., overclock to 160 MHz)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP8266_compat",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP8266 (4 MB Flash: D1 mini u. a., COMPAT: besser für manche ESP8266-Boards)",
+     "en": "ESP8266 (4MB Flash: D1 mini etc., COMPAT: better for some ESP8266 boards)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32-C3",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-C3 (4 MB Flash)",
+     "en": "ESP32-C3 (4MB Flash)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32-S2",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S2 (4 MB Flash, mit Usermod Audio Reactive)",
+     "en": "ESP32-S2 (4MB Flash, with Audio reactive Usermod)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32-S3_16MB_opi",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (16 MB Flash, OPI-Flash, mit Usermod Audio Reactive)",
+     "en": "ESP32-S3 (16MB Flash, OPI FLASH, with Audio reactive Usermod)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32-S3_4M_qspi",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (4 MB Flash, mit Usermod Audio Reactive)",
+     "en": "ESP32-S3 (4MB Flash, with Audio reactive Usermod)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32-S3_8MB_opi",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (8 MB Flash, OPI-Flash, mit Usermod Audio Reactive)",
+     "en": "ESP32-S3 (8MB Flash, OPI FLASH, with Audio reactive Usermod)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive)",
+     "en": "ESP32 (4MB Flash, with Audio reactive Usermod)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32_WROVER",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, für WROVER: mit PSRAM)",
+     "en": "ESP32 (4MB Flash, with Audio reactive Usermod, for WROVER: with PSRAM)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32_Ethernet",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, Ethernet, mit Usermod Audio Reactive)",
+     "en": "ESP32 (4MB Flash, Ethernet, with Audio reactive Usermod)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+    "release": "wled-16x-nightly",
+    "board": "v57",
+    "label": {
+     "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+     "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/16.1.0-dev/ESP32C3_4MB_ARE",
+    "release": "wled-16x-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-C3 (4 MB Flash, mit Usermod Audio Reactive)",
+     "en": "ESP32-C3 (4MB Flash, with Audio reactive Usermod)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP8266",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP8266 (4 MB Flash: D1 mini u. a.)",
+     "en": "ESP8266 (4MB Flash: D1 mini etc.)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP8266_160",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP8266 (4 MB Flash: D1 mini u. a., auf 160 MHz übertaktet)",
+     "en": "ESP8266 (4MB Flash: D1 mini etc., overclock to 160 MHz)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP8266_compat",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP8266 (4 MB Flash: D1 mini u. a., COMPAT: besser für manche ESP8266-Boards)",
+     "en": "ESP8266 (4MB Flash: D1 mini etc., COMPAT: better for some ESP8266 boards)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32-C3",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-C3 (4 MB Flash)",
+     "en": "ESP32-C3 (4MB Flash)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32-S2",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S2 (4 MB Flash)",
+     "en": "ESP32-S2 (4MB Flash)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32-S3_16MB_opi",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (16 MB Flash, OPI-Flash)",
+     "en": "ESP32-S3 (16MB Flash, OPI FLASH)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32-S3_4M_qspi",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (4 MB Flash)",
+     "en": "ESP32-S3 (4MB Flash)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32-S3_8MB_opi",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (8 MB Flash, OPI-Flash)",
+     "en": "ESP32-S3 (8MB Flash, OPI FLASH)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash)",
+     "en": "ESP32 (4MB Flash)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32_WROVER",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, für WROVER: mit PSRAM)",
+     "en": "ESP32 (4MB Flash, for WROVER: with PSRAM)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "wled/17.0.0-devV5/ESP32_Ethernet",
+    "release": "wled-main-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, Ethernet)",
+     "en": "ESP32 (4MB Flash, Ethernet)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32S3_8MB_M",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (8 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+     "en": "ESP32-S3 (8MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32_4MB_M",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+     "en": "ESP32 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32_4MB_S",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, S: Audio Reactive, keine weiteren Usermods)",
+     "en": "ESP32 (4MB Flash, S: Audioreactive, no other Usermods included)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32_4MB_V4_M",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder, auf Basis von ESP-IDF V4 (behebt Neustart-Probleme))",
+     "en": "ESP32 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder, ESPIDF V4 based (fixes reboot issues))"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32_4MB_V4_S",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, S: Audio Reactive, keine weiteren Usermods, auf Basis von ESP-IDF V4 (behebt Neustart-Probleme))",
+     "en": "ESP32 (4MB Flash, S: Audioreactive, no other Usermods included, ESPIDF V4 based (fixes reboot issues))"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32_4MB_XL",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, XL: Audio Reactive, viele Usermods)",
+     "en": "ESP32 (4MB Flash, XL: Audioreactive, Lots of usermods included)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32c3dev_4MB_M",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-C3 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+     "en": "ESP32-C3 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32s2_4MB_M",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S2 (4 MB Flash, M: Audio Reactive, Usermods: Temp, AutoSave, 4-L Display, Rotary Encoder)",
+     "en": "ESP32-S2 (4MB Flash, M: Audioreactive, Usermods incl: Temp, AutoSave, 4-L Display, Rotary encoder)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "mm/14.7.3-mdev/esp32s2_4MB_S",
+    "release": "mm-mdev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S2 (4 MB Flash, S: Audio Reactive, keine weiteren Usermods)",
+     "en": "ESP32-S2 (4MB Flash, S: Audioreactive, no other Usermods included)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "blaz/0.15.3-b2/ESP32-S3_16MB_opi",
+    "release": "blaz-dev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (16 MB Flash, OPI-Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+     "en": "ESP32-S3 (16MB Flash, OPI FLASH, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "blaz/0.15.3-b2/ESP32-S3_4M_qspi",
+    "release": "blaz-dev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (4 MB Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+     "en": "ESP32-S3 (4MB Flash, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "blaz/0.15.3-b2/ESP32-S3_8MB_opi",
+    "release": "blaz-dev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32-S3 (8 MB Flash, OPI-Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+     "en": "ESP32-S3 (8MB Flash, OPI FLASH, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "blaz/0.15.3-b2/ESP32",
+    "release": "blaz-dev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+     "en": "ESP32 (4MB Flash, with Audio reactive Usermod, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+    },
+    "legacy": null
+   },
+   {
+    "id": "blaz/0.15.3-b2/ESP32_WROVER",
+    "release": "blaz-dev-nightly",
+    "board": null,
+    "label": {
+     "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, für WROVER: mit PSRAM, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
+     "en": "ESP32 (4MB Flash, with Audio reactive Usermod, for WROVER: with PSRAM, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+    },
+    "legacy": null
+   }
+  ]
+ },
+ "auto": {
+  "releases": [],
+  "firmwares": []
+ }
+}

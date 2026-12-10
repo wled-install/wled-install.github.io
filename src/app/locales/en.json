@@ -1,0 +1,205 @@
+{
+  "app": {
+    "intro": "First choose your controller. Then we only show firmware that fits.",
+    "help": "Help",
+    "tabs": {
+      "guided": "Guided selection",
+      "guidedSub": "Default",
+      "versions": "All versions",
+      "versionsSub": "Overview table",
+      "expert": "Expert list",
+      "expertSub": "Search and filter"
+    },
+    "steps": { "board": "Board", "software": "Software", "version": "Version", "variant": "Variant" },
+    "abc": "ABC! WLED controllers",
+    "abcNote": "For ABC! controllers the matching firmware is preselected and the settings are already included.",
+    "otherChip": "Other controller: by chip",
+    "versionCount_one": "{{count}} version",
+    "versionCount_other": "{{count}} versions",
+    "chipHint": {
+      "ESP8266": "older, low-cost modules (D1 mini, NodeMCU)",
+      "ESP32": "the classic, most boards",
+      "ESP32-C3": "small, single core, native USB",
+      "ESP32-S2": "e.g. Lolin S2 mini",
+      "ESP32-S3": "fast, often 8 or 16 MB, OPI",
+      "ESP32-P4": "new, very powerful"
+    },
+    "whichSoftware": "Which software for {{chip}}?",
+    "forMost": "For most users",
+    "fork": "Fork",
+    "whichVersion": "{{line}}: which version?",
+    "whichVersionHint": "If in doubt, take the topmost stable version.",
+    "variantsFor_one": "{{count}} variant for {{chip}}",
+    "variantsFor_other": "{{count}} variants for {{chip}}",
+    "chooseVariant": "Choose variant",
+    "onlyOneVariant": "There is only one variant of this version.",
+    "whichVariant": "Which variant fits?",
+    "whichVariantText": "Ethernet only if the board has a LAN port. OPI/QSPI and flash size are printed on the module (e.g. \"N16R8\" = 16 MB, OPI). If the flash size is unknown, automatic detection helps.",
+    "otherVersionsFor": "Other versions for {{board}}",
+    "genericInstead": "Generic firmware without ABC! settings:",
+    "genericChoose": "choose generic {{chip}}",
+    "basic": "basic features",
+    "channel": { "stable": "Stable", "nightly": "Nightly", "old": "Older", "exp": "Experimental" },
+    "channelHelp": {
+      "stable": "Tested release.",
+      "nightly": "Rebuilt every night from the current development state. Newest features, may contain bugs.",
+      "old": "Older version, e.g. for existing installations.",
+      "exp": "For trying out, not for permanent use."
+    },
+    "feature": { "ethernet": "Ethernet", "audioreactive": "Audio", "dmx": "DMX", "multi_relay": "MultiRelay", "psram": "PSRAM" },
+    "recommended": "Recommended",
+    "settingsIncluded": "Matching settings for this board are already included. After flashing, only set up Wi-Fi.",
+    "built": "Build date",
+    "everyNight": "rebuilt every night",
+    "source": "Source",
+    "chip": "Chip",
+    "flash": "{{size}} MB flash",
+    "install": "Install via USB",
+    "download": "Download files (ZIP)",
+    "downloading": "Downloading files …",
+    "problems": "Problems installing? Open tips",
+    "whatIsFlashed": "What is flashed? ({{count}} parts from exactly this build)",
+    "part": "Part",
+    "address": "Address",
+    "size": "Size",
+    "partsNote": "Bootloader and partitions come from the same build as the firmware.",
+    "wifiAfter": "Set up Wi-Fi after installation",
+    "riskConfirm": "I understand: this version is not fully tested and may contain bugs.",
+    "role": { "bootloader": "Bootloader", "partitions": "Partition table", "boot_app0": "boot_app0", "app": "Firmware" },
+    "browser": {
+      "none": "Installing via USB is not possible in this browser.",
+      "noneText": "Please open the page on a computer in Chrome or Edge. Downloading works here too.",
+      "firefox": "Firefox is not recommended for USB installation.",
+      "firefoxText": "It may work but often fails in practice. Chrome or Edge on a computer work reliably."
+    },
+    "detect": {
+      "unsure": "Chip unknown?",
+      "button": "Detect board automatically (optional)",
+      "busy": "Connecting via USB …",
+      "found": "Detected: {{chip}} · {{size}} MB flash",
+      "askAbc": "The chip alone does not tell whether it is an ABC! controller. Which controller is connected?",
+      "noAbc": "No ABC! controller matches.",
+      "other": "Other {{chip}} controller (generic)",
+      "generic": "{{chip}} controller (generic)",
+      "discard": "Discard detection",
+      "failed": "Detection failed: {{msg}}",
+      "unsupported": "This chip is not offered here: {{chip}}"
+    },
+    "versions": {
+      "intro": "All versions at a glance. Choose your board to see only matching firmware.",
+      "all": "All",
+      "coverage": "Which version exists for which chip?",
+      "version": "Version",
+      "kind": "Type",
+      "coverageNote": "Dot = at least one variant available. Choose a board above to see variants and install.",
+      "software": "Software",
+      "recNote": "★ = recommended for this board.",
+      "variantsOf": "Variants of {{name}}",
+      "pick": "Click a version in the table."
+    },
+    "expert": {
+      "intro": "For those who know exactly what they are looking for. Recommendations for ABC! boards are on top.",
+      "count": "{{n}} of {{total}}",
+      "search": "Search, e.g. \"S3 16 MB\", \"Ethernet Audio\", \"V57\"",
+      "chip": "Chip",
+      "software": "Software",
+      "kind": "Type",
+      "feature": "Feature",
+      "abcOnly": "ABC! only",
+      "recGroup": "Recommended for ABC! boards",
+      "none": "No firmware matches these filters.",
+      "reset": "Reset filters",
+      "install": "Select"
+    },
+    "helpTitle": "Help with problems",
+    "helpChip": "Tips for {{chip}} are on top.",
+    "helpGeneric": "The most common problems and how to solve them.",
+    "important": "important for {{chip}}",
+    "close": "Close",
+    "tips": [
+      {
+        "id": "port",
+        "chips": "all",
+        "title": "No device in the list when connecting",
+        "items": [
+          "Check the USB cable: many cables only charge and do not transfer data. Try another cable.",
+          "Use another USB port on the computer, preferably directly without a hub.",
+          "Install the driver for the USB chip on the board: CP210x (small square chip), CH34x (rectangular chip) or CH9102x (small square chip). Then restart the browser.",
+          "Close other programs using the port (Arduino IDE, PlatformIO monitor, other browser tabs)."
+        ]
+      },
+      {
+        "id": "boot",
+        "chips": ["ESP32-C3", "ESP32-S2", "ESP32-S3", "ESP32-P4"],
+        "title": "Boot button: connecting fails (ESP32-C3, -S2, -S3)",
+        "items": [
+          "Unplug the USB cable.",
+          "Press and hold the boot button (the second button, not reset).",
+          "Plug in the cable, then release the button.",
+          "Now click \"Install via USB\" and choose the port."
+        ]
+      },
+      {
+        "id": "reset",
+        "chips": "all",
+        "title": "Nothing happens after installation",
+        "items": [
+          "Press reset once or briefly disconnect power. On ESP32-C3, -S2 and -S3 this is often needed after flashing.",
+          "If it stays at \"Wrapping up\", you can close the dialog. The firmware is installed anyway."
+        ]
+      },
+      {
+        "id": "loop",
+        "chips": "all",
+        "title": "Controller keeps restarting or stays dark",
+        "items": [
+          "Wrong variant? On ESP32-S3 check OPI or QSPI and the flash size (printed on the module, e.g. \"N16R8\" = 16 MB, OPI). Automatic detection helps.",
+          "Install again and choose \"Erase device\" in the dialog. Note: this removes the saved settings.",
+          "Check the power supply: too weak a supply causes restarts as soon as LEDs light up."
+        ]
+      },
+      {
+        "id": "wifi",
+        "chips": "all",
+        "title": "Wi-Fi setup does not appear",
+        "items": [
+          "Restart the controller and wait about 30 seconds.",
+          "Alternatively connect to the Wi-Fi \"WLED-AP\" (password wled1234) and open 4.3.2.1 in the browser. Enter your own Wi-Fi there."
+        ]
+      },
+      {
+        "id": "keep",
+        "chips": "all",
+        "title": "Will my settings be kept?",
+        "items": [
+          "With a normal update, yes. Only \"Erase device\" resets everything.",
+          "For ABC! controllers with the recommended firmware, the matching settings are already included in the firmware.",
+          "Tip: first download a configuration backup in WLED under Settings → Security & Updates."
+        ]
+      },
+      {
+        "id": "browser",
+        "chips": "all",
+        "title": "Which browser works?",
+        "items": [
+          "Reliable: Chrome or Edge on a computer.",
+          "Firefox: may work but often fails.",
+          "Safari, iPhone, iPad and Android phones: USB installation not possible, download only."
+        ]
+      },
+      {
+        "id": "more",
+        "chips": "all",
+        "title": "More help",
+        "items": [
+          "WLED FAQ with common questions: wled-faq.github.io",
+          "WLED wiki: kno.wled.ge",
+          "For ABC! controllers: contact via the MyHome-Control shop"
+        ]
+      }
+    ],
+    "disclaimerTitle": "Disclaimer",
+    "compileLink": "Compile your own firmware",
+    "license": "Software licenses (PDF)"
+  }
+}

@@ -1,0 +1,2 @@
+# PlatformIO for the nightly builds (workflow nightly.yml); same major version as the old workflows used.
+platformio>=6.1.19,<7

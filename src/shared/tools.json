@@ -1,0 +1,52 @@
+[
+  {
+    "id": "install",
+    "url": "https://wled-install.github.io/",
+    "name": {
+      "de": "Installieren",
+      "en": "Install",
+      "ru": "Установка",
+      "ua": "Встановлення"
+    }
+  },
+  {
+    "id": "calculator",
+    "url": "https://wled-calculator.github.io/",
+    "name": {
+      "de": "Rechner",
+      "en": "Calculator",
+      "ru": "Калькулятор",
+      "ua": "Калькулятор"
+    }
+  },
+  {
+    "id": "compile",
+    "url": "https://wled-compile.github.io/",
+    "name": {
+      "de": "Compiler",
+      "en": "Compiler",
+      "ru": "Компилятор",
+      "ua": "Компілятор"
+    }
+  },
+  {
+    "id": "faq",
+    "url": "https://wled-faq.github.io/",
+    "name": {
+      "de": "FAQ",
+      "en": "FAQ",
+      "ru": "ЧАВО",
+      "ua": "ЧаПи"
+    }
+  },
+  {
+    "id": "wiring",
+    "url": "https://wled-wiring.github.io/",
+    "name": {
+      "de": "Verkabelung",
+      "en": "Wiring",
+      "ru": "Подключение",
+      "ua": "Підключення"
+    }
+  }
+]

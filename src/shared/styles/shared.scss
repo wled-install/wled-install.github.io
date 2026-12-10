@@ -1,0 +1,146 @@
+// Shared design tokens (G-36: blue accent) on top of Bootstrap 5.3. Dark mode via data-bs-theme (G-07).
+$primary: #1f5fd1;
+$link-color: #1f5fd1;
+$font-family-sans-serif:
+  system-ui,
+  -apple-system,
+  'Segoe UI',
+  Roboto,
+  'Helvetica Neue',
+  Arial,
+  sans-serif;
+$enable-shadows: false;
+
+@import 'bootstrap/scss/bootstrap';
+
+[data-bs-theme='dark'] {
+  --bs-primary: #6b9cff;
+  --bs-primary-rgb: 107, 156, 255;
+  --bs-link-color: #9dbdff;
+  --bs-link-color-rgb: 157, 189, 255;
+  --bs-link-hover-color: #c4d7ff;
+  .btn-primary {
+    --bs-btn-bg: #6b9cff;
+    --bs-btn-border-color: #6b9cff;
+    --bs-btn-color: #0a1630;
+    --bs-btn-hover-bg: #8ab0ff;
+    --bs-btn-hover-border-color: #8ab0ff;
+    --bs-btn-hover-color: #0a1630;
+    --bs-btn-active-bg: #8ab0ff;
+    --bs-btn-active-color: #0a1630;
+  }
+  // Bootstrap's outline-secondary (#6c757d) is below 4.5:1 on the dark background
+  .btn-outline-secondary {
+    --bs-btn-color: #b8c0c8;
+    --bs-btn-border-color: #8a939c;
+    --bs-btn-hover-bg: #8a939c;
+    --bs-btn-hover-border-color: #8a939c;
+    --bs-btn-hover-color: #111;
+    --bs-btn-disabled-color: #8a939c;
+  }
+  .nav-pills {
+    --bs-nav-pills-link-active-bg: #6b9cff;
+    --bs-nav-pills-link-active-color: #0a1630;
+  }
+}
+
+.wled-rainbow {
+  font-weight: 700;
+  font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.2rem);
+  line-height: 1.15;
+  margin: 0.75rem 0 0.25rem;
+  span {
+    color: var(--c);
+  }
+}
+[data-bs-theme='dark'] .wled-rainbow span {
+  color: var(--c-dark);
+}
+
+.wled-tools .nav-link {
+  padding: 0.35rem 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+// header symbols (G-40)
+.wled-tool-icon {
+  border-radius: 4px;
+  flex: none;
+}
+.wled-icon {
+  vertical-align: -0.125em;
+  flex: none;
+}
+.btn .wled-icon {
+  margin-right: 0.35rem;
+}
+// symbol inside a select, left of the text (the select keeps its native behaviour)
+.wled-select-icon {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  > svg {
+    position: absolute;
+    left: 0.55rem;
+    pointer-events: none;
+  }
+  > .form-select {
+    padding-left: 2.05rem;
+  }
+  > .wled-icon {
+    color: var(--bs-secondary-color);
+  }
+}
+.wled-flag {
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+[data-bs-theme='dark'] .wled-flag {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+.wled-carousel {
+  max-width: 900px;
+  margin: 0 auto;
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    display: block;
+  }
+  // 24×24 px hit area (WCAG 2.2 target size), small visible dot
+  .wled-dot {
+    width: 24px;
+    height: 24px;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    display: inline-grid;
+    place-items: center;
+    &::before {
+      content: '';
+      width: 0.65rem;
+      height: 0.65rem;
+      border-radius: 50%;
+      border: 1px solid var(--bs-secondary-color);
+    }
+    &.active::before {
+      background: var(--bs-primary);
+      border-color: var(--bs-primary);
+    }
+  }
+}
+
+.wled-legal summary {
+  cursor: pointer;
+  color: var(--bs-link-color);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

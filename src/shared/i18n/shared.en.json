@@ -1,0 +1,26 @@
+{
+  "shell": {
+    "tools": "Tools",
+    "language": "Language",
+    "theme": "Appearance",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "skip": "Skip to content"
+  },
+  "footer": {
+    "useful": "Useful information",
+    "wiki": "WLED wiki",
+    "shops": "Professional WLED controllers",
+    "imprint": "Legal notice",
+    "privacy": "Data privacy"
+  },
+  "carousel": {
+    "label": "Products in the shop",
+    "prev": "Previous image",
+    "next": "Next image",
+    "slide": "Image {{n}} of {{total}}",
+    "pause": "Pause",
+    "play": "Play"
+  }
+}
