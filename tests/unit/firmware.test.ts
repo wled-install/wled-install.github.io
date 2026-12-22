@@ -229,6 +229,17 @@ describe('buildManifest', () => {
     expect(buildManifest(v43(), { baseUrl: base, improv: false }).new_install_improv_wait_time).toBe(0);
   });
 
+  it('erases by default; without erasing ESP Web Tools has to ask (INS-13)', () => {
+    expect(buildManifest(v43(), { baseUrl: base, erase: true }).new_install_prompt_erase).toBe(false);
+    expect(buildManifest(v43(), { baseUrl: base, erase: false }).new_install_prompt_erase).toBe(true);
+  });
+
+  // WLED reports "WLED" via Improv; an equal name would make ESP Web Tools update without erasing (INS-13)
+  it('never uses the bare firmware name that WLED reports', () => {
+    expect(buildManifest(v43(), { baseUrl: base }).name).not.toBe('WLED');
+    expect(buildManifest(v43({ product_name: null }), { baseUrl: base }).name).toBe('WLED (ESP32)');
+  });
+
   it('sorts parts by offset regardless of their order in build-info.json', () => {
     const shuffled = v43({ parts: [...v43().parts].reverse() });
     expect(buildManifest(shuffled, { baseUrl: base }).builds[0]!.parts.map((p) => p.offset)).toEqual([4096, 32768, 57344, 65536]);

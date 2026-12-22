@@ -234,6 +234,14 @@
             "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
             "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
           }
+        },
+        {
+          "env": "esp32p4_16MB",
+          "board": null,
+          "label": {
+            "de": "ESP32-P4 (16 MB Flash, z. B. Waveshare ESP32-P4-NANO, nur WLAN (C6-Funkchip braucht aktuelle Firmware), noch kein Ethernet, SEHR EXPERIMENTELL)",
+            "en": "ESP32-P4 (16MB Flash, e.g. Waveshare ESP32-P4-NANO, Wi-Fi only (C6 radio chip needs up-to-date firmware), no Ethernet yet, HIGHLY EXPERIMENTAL)"
+          }
         }
       ]
     },
@@ -365,6 +373,24 @@
           "label": {
             "de": "ESP32 (4 MB Flash, mit Usermod Audio Reactive, für WROVER: mit PSRAM, HUB75, WS28xx Dual-Chip, transparente Pixel, große Ledmaps und vieles mehr)",
             "en": "ESP32 (4MB Flash, with Audio reactive Usermod, for WROVER: with PSRAM, HUB75, WS28xx dual chip, transp. pixels, large ledmaps and much more)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "troy-p4-dev",
+      "line": "troy",
+      "repo": "troyhacks/WLED",
+      "ref": "P4_Experimental_Dev",
+      "npm": false,
+      "override": null,
+      "envs": [
+        {
+          "env": "ABC_WLED_ESP32P4_Shield_V2",
+          "board": "p4v2",
+          "label": {
+            "de": "WLED Shield ESP32-P4 V2, für Waveshare ESP32-P4-NANO, Ethernet, Audio Reactive, EXPERIMENTELL",
+            "en": "WLED Shield ESP32-P4 V2, used with waveshare ESP32-P4-NANO, Ethernet, Audio Reactive, EXPERIMENTAL"
           }
         }
       ]

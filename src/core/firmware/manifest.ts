@@ -14,6 +14,11 @@ export interface ManifestOptions {
   baseUrl: string;
   /** wait for Improv Wi-Fi setup after flashing (legacy: 10 s, "no improv" variant: 0) */
   improv?: boolean;
+  /**
+   * Erase the whole flash before writing (default, as always). ESP Web Tools has no "never erase":
+   * new_install_prompt_erase=false erases without asking, true asks. The page answers that question itself (src/app/eraseQuestion.ts, INS-13).
+   */
+  erase?: boolean;
   /** shown in the ESP Web Tools dialog; default "WLED (<chip>[, <product>])" */
   name?: string;
 }
@@ -32,7 +37,7 @@ export function buildManifest(info: BuildInfo, opts: ManifestOptions): EspWebToo
   return {
     name: opts.name ?? `WLED (${info.chip}${info.product_name ? `, ${info.product_name}` : ''})`,
     version: info.version,
-    new_install_prompt_erase: false,
+    new_install_prompt_erase: opts.erase === false,
     new_install_improv_wait_time: opts.improv === false ? 0 : IMPROV_WAIT_SECONDS,
     builds: [{ chipFamily: info.chip, parts }],
   };

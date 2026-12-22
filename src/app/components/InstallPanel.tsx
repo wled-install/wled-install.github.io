@@ -6,6 +6,7 @@ import type { Firmware } from '../../core/firmwareIndex';
 import { fmtDate, sourceOf, variantName } from '../data';
 import { legalTexts } from '../site';
 import { downloadZip } from '../download';
+import { skipEraseQuestion } from '../eraseQuestion';
 import type { UsbSupport } from '../support';
 import { BrowserNote } from './BrowserNote';
 import { ChannelBadge, FeatureTags } from './bits';
@@ -22,6 +23,7 @@ export function InstallPanel({ fw, support, onHelp, highlight }: InstallPanelPro
   const { t, i18n } = useTranslation();
   const lang = i18n.language as Lang;
   const [improv, setImprov] = useState(true);
+  const [erase, setErase] = useState(true);
   // risk confirmation belongs to one firmware; choosing another one requires a new confirmation
   const [confirmedFor, setConfirmedFor] = useState<string | null>(null);
   const confirmed = confirmedFor === fw.id;
@@ -31,9 +33,9 @@ export function InstallPanel({ fw, support, onHelp, highlight }: InstallPanelPro
   // manifest generated in the browser and handed to ESP Web Tools as blob: URL (INS-78)
   const manifestUrl = useMemo(() => {
     const base = new URL(`${import.meta.env.BASE_URL}fw/${fw.id}/`, location.href).href;
-    const blob = new Blob([JSON.stringify(buildManifest(fw.info, { baseUrl: base, improv }))], { type: 'application/json' });
+    const blob = new Blob([JSON.stringify(buildManifest(fw.info, { baseUrl: base, improv, erase }))], { type: 'application/json' });
     return URL.createObjectURL(blob);
-  }, [fw, improv]);
+  }, [fw, improv, erase]);
   useEffect(() => () => URL.revokeObjectURL(manifestUrl), [manifestUrl]);
 
   const canInstall = support !== 'none' && (!risky || confirmed);
@@ -81,26 +83,49 @@ export function InstallPanel({ fw, support, onHelp, highlight }: InstallPanelPro
           {warnAfter}
         </p>
         <BrowserNote support={support} />
-        {risky && (
-          <div className="form-check">
-            <input
-              className="form-check-input"
-              type="checkbox"
-              id="risk"
-              checked={confirmed}
-              onChange={(e) => setConfirmedFor(e.target.checked ? fw.id : null)}
-            />
-            <label className="form-check-label small" htmlFor="risk">
-              {t('app.riskConfirm')}
-            </label>
-          </div>
-        )}
         <div className="form-check">
           <input className="form-check-input" type="checkbox" id="improv" checked={improv} onChange={(e) => setImprov(e.target.checked)} />
           <label className="form-check-label small" htmlFor="improv">
             {t('app.wifiAfter')}
           </label>
         </div>
+        <div className="form-check">
+          <input
+            className="form-check-input"
+            type="checkbox"
+            id="erase"
+            aria-describedby="erase-hint"
+            checked={erase}
+            onChange={(e) => setErase(e.target.checked)}
+          />
+          <label className="form-check-label small" htmlFor="erase">
+            {t('app.erase')}
+          </label>
+          <div className="small text-body-secondary" id="erase-hint" aria-live="polite">
+            {t(erase ? 'app.eraseOn' : 'app.eraseOff')}
+          </div>
+        </div>
+        {risky && (
+          <div className={`border rounded p-3 ${confirmed ? '' : 'border-warning bg-warning-subtle'}`} data-testid="risk-box">
+            <div className="form-check mb-0">
+              <input
+                className={`form-check-input ${confirmed ? '' : 'border-secondary'}`}
+                type="checkbox"
+                id="risk"
+                required
+                aria-describedby="risk-hint"
+                checked={confirmed}
+                onChange={(e) => setConfirmedFor(e.target.checked ? fw.id : null)}
+              />
+              <label className="form-check-label fw-bold" htmlFor="risk">
+                {t('app.riskConfirm')}
+              </label>
+              <div className="small mt-1" id="risk-hint">
+                {t('app.riskRequired')}
+              </div>
+            </div>
+          </div>
+        )}
         <div className="d-flex flex-wrap gap-2">
           <InstallButton manifest={manifestUrl} disabled={!canInstall} label={t('app.install')} />
           <button
@@ -168,6 +193,7 @@ function InstallButton({ manifest, disabled, label }: { manifest: string; disabl
   useEffect(() => {
     if (disabled) return;
     let alive = true;
+    skipEraseQuestion();
     void import('esp-web-tools/dist/install-button.js').then(() => alive && setReady(true));
     return () => {
       alive = false;

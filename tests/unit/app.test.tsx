@@ -103,6 +103,23 @@ describe('install page', () => {
     expect(screen.getAllByRole('radio').length).toBe(3);
   });
 
+  it('without a stable version the version step says so and marks the recommended release (INS-82)', () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: /^ESP32-P4/ }));
+    fireEvent.click(screen.getByRole('button', { name: /Troys Fork/ }));
+    expect(screen.getByText('Für ESP32-P4 gibt es hier keine stabile Version.')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: /^14\.5\.1\s.*Empfohlen/ })).toBeInTheDocument();
+  });
+
+  it('a line with a stable version keeps its badge and hint, without a board recommendation (INS-82)', () => {
+    render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: /^ESP32(?!-)/ }));
+    expect(screen.getByRole('button', { name: /WLED \(offiziell\)/ })).toHaveTextContent('Für die meisten');
+    fireEvent.click(screen.getByRole('button', { name: /WLED \(offiziell\)/ }));
+    expect(screen.getByText(/Im Zweifel die oberste stabile Version/)).toBeInTheDocument();
+    expect(screen.queryByText('Empfohlen')).toBeNull();
+  });
+
   it('nightly builds need a confirmation before install and download (INS-12)', () => {
     render(<App />);
     fireEvent.click(screen.getByRole('button', { name: /^ESP32-C3/ }));

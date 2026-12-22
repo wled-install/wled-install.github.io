@@ -5,8 +5,8 @@ import { COUNTER_BOOT_SCRIPT } from '../../src/shared/counterBoot';
 
 const FIRMWARE_COUNT = Object.keys(index.firmwares).length;
 
-async function seriousA11y(page: Page) {
-  const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+async function seriousA11y(page: Page, include = 'html') {
+  const axe = await new AxeBuilder({ page }).include(include).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
   return axe.violations
     .filter((v) => v.impact === 'serious' || v.impact === 'critical')
     .map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`);
@@ -32,7 +32,7 @@ test('ABC! board shows the recommended firmware', async ({ page }) => {
   await page.goto('/?lang=de');
   await page.getByRole('button', { name: /ABC! WLED Controller V57/ }).click();
   const panel = page.getByRole('region', { name: 'Über USB installieren' }).first();
-  await expect(panel.getByText('Empfohlen')).toBeVisible();
+  await expect(panel.getByText('Empfohlen', { exact: true })).toBeVisible();
   await expect(panel.getByRole('heading', { name: /16\.0\.1/ })).toBeVisible();
   // the MultiRelay build is its own variant, recognisable by its feature tag
   const multiRelay = page.getByRole('radio', { name: /16\.0\.1.*MultiRelay/ });
@@ -67,6 +67,32 @@ test('chip path to a variant and ESP Web Tools is ready', async ({ page }) => {
   expect(await seriousA11y(page)).toEqual([]);
 });
 
+for (const lang of ['de', 'en'] as const) {
+  for (const theme of ['light', 'dark'] as const) {
+    test(`required risk confirmation stands out and explains the locked buttons ${lang} ${theme} (INS-12)`, async ({ page }, info) => {
+      await page.addInitScript((t) => localStorage.setItem('wled-theme', t), theme);
+      await page.goto(`/?lang=${lang}&chip=ESP32-P4`);
+      await page.getByRole('button', { name: /Troy/ }).click();
+      await page.getByRole('button', { name: /^14\.5\.1\s/ }).click();
+      const box = page.getByTestId('risk-box');
+      const risk = box.getByRole('checkbox', { name: lang === 'de' ? /Ich habe verstanden/ : /I understand/ });
+      const download = page.getByRole('button', { name: lang === 'de' ? /Dateien herunterladen/ : /Download files/ });
+      const install = page.getByRole('button', { name: lang === 'de' ? 'Über USB installieren' : 'Install via USB' });
+      await expect(risk).toHaveAccessibleDescription(lang === 'de' ? /^Pflicht:/ : /^Required:/);
+      await expect(box.locator('label')).toHaveCSS('font-weight', '700');
+      await expect(download).toBeDisabled();
+      await expect(install).toBeDisabled();
+      expect(await seriousA11y(page, '[data-testid="risk-box"]')).toEqual([]);
+      await info.attach('locked', { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' });
+      await risk.check();
+      await expect(download).toBeEnabled();
+      await expect(install).toBeEnabled();
+      expect(await seriousA11y(page, '[data-testid="risk-box"]')).toEqual([]);
+      await info.attach('confirmed', { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' });
+    });
+  }
+}
+
 test('all versions tab and expert list', async ({ page }) => {
   await page.goto('/?lang=de#versions');
   await expect(page.getByText('Welche Version gibt es für welchen Chip?')).toBeVisible();
@@ -98,6 +124,72 @@ test('without Web Serial the install button is disabled, download stays (INS-17)
   await expect(page.getByText('Installation über USB ist in diesem Browser nicht möglich.')).toBeVisible();
   await expect(page.getByRole('button', { name: 'Über USB installieren' })).toBeDisabled();
   await expect(page.getByRole('button', { name: /Dateien herunterladen/ })).toBeEnabled();
+});
+
+test('without Web Serial the risk confirmation unlocks only the download (INS-12, INS-17)', async ({ page }) => {
+  await page.addInitScript(() => Object.defineProperty(Navigator.prototype, 'serial', { get: () => undefined }));
+  await page.goto('/?lang=de&chip=ESP32-P4');
+  await page.getByRole('button', { name: /Troy/ }).click();
+  await page.getByRole('button', { name: /^14\.5\.1\s/ }).click();
+  const download = page.getByRole('button', { name: /Dateien herunterladen/ });
+  await expect(download).toBeDisabled();
+  await page.getByRole('checkbox', { name: /Ich habe verstanden/ }).check();
+  await expect(download).toBeEnabled();
+  await expect(page.getByRole('button', { name: 'Über USB installieren' })).toBeDisabled();
+});
+
+test('erase option explains both choices in English (INS-13)', async ({ page }) => {
+  await page.goto('/?lang=en&board=v43');
+  const erase = page.getByRole('checkbox', { name: 'Erase the whole flash first' });
+  await expect(erase).toHaveAccessibleDescription(/will be lost/);
+  await erase.uncheck();
+  await expect(erase).toHaveAccessibleDescription(/usually kept/);
+  expect(await seriousA11y(page)).toEqual([]);
+});
+
+// a silent fake port: ESP Web Tools finds no Improv and shows its plain dashboard; nothing is flashed
+test('erase option decides what the real ESP Web Tools dialog does (INS-13)', async ({ page }, info) => {
+  test.skip(info.project.name === 'mobile', 'on Android ESP Web Tools uses WebUSB instead of the faked serial port');
+  await page.addInitScript(() => {
+    const port = Object.assign(new EventTarget(), {
+      readable: null as ReadableStream | null,
+      writable: null as WritableStream | null,
+      getInfo: () => ({}),
+      setSignals: async () => {},
+      getSignals: async () => ({}),
+      async open() {
+        this.readable = new ReadableStream();
+        this.writable = new WritableStream();
+      },
+      async close() {
+        this.readable = this.writable = null;
+      },
+    });
+    Object.defineProperty(Navigator.prototype, 'serial', {
+      get: () => Object.assign(new EventTarget(), { requestPort: async () => port, getPorts: async () => [] }),
+    });
+  });
+  const dialog = page.locator('ewt-install-dialog');
+  const open = async () => {
+    await page.locator('esp-web-install-button').getByRole('button').click();
+    await dialog.getByText(/^Install WLED/).click({ timeout: 20_000 });
+  };
+  await page.goto('/?lang=de&board=v43');
+  const erase = page.getByRole('checkbox', { name: 'Flash vorher komplett löschen' });
+  await expect(erase).toBeChecked();
+  await expect(erase).toHaveAccessibleDescription(/gehen verloren/);
+  await open();
+  await expect(dialog.getByText('All data on the device will be erased.')).toBeVisible();
+
+  await page.reload();
+  await erase.uncheck();
+  await expect(erase).toHaveAccessibleDescription(/bleiben in der Regel erhalten/);
+  await open();
+  // no second question: straight to the confirmation, without erasing
+  await expect(dialog.getByText(/Do you want to install/)).toBeVisible();
+  await expect(dialog.getByText(/erase the device/)).toHaveCount(0);
+  expect(await dialog.evaluate((d) => (d as unknown as { _installErase: boolean })._installErase)).toBe(false);
+  await expect(dialog.getByText('All data on the device will be erased.')).toHaveCount(0);
 });
 
 test('help list opens with chip-specific tips first (INS-15)', async ({ page }) => {

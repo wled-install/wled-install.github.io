@@ -13,6 +13,7 @@ import {
   releasesOf,
   variantName,
 } from '../data';
+import { hasStable } from '../../core/firmwareIndex';
 import type { UsbSupport } from '../support';
 import { ChannelBadge, FeatureTags } from './bits';
 import { DetectBox } from './DetectBox';
@@ -147,31 +148,39 @@ export function Guided({ state: s, setState, support, onHelp }: GuidedProps) {
         <>
           <h2 className="h5 mb-3">{t('app.whichSoftware', { chip: s.chip })}</h2>
           <div className="row g-2">
-            {linesOf(genericForChip(s.chip)).map((l) => (
-              <div className="col-12 col-md-6" key={l.id}>
-                <button
-                  type="button"
-                  className="card w-100 text-start h-100 wled-pick"
-                  aria-pressed={s.line === l.id}
-                  onClick={() => set({ step: 3, line: l.id, release: null, fw: null })}
-                >
-                  <span className="card-body d-grid gap-1">
-                    <span className="d-flex flex-wrap gap-2 align-items-center">
-                      <span className="fw-semibold">{pick(l.name, lang)}</span>
-                      <span className={`badge ${l.kind === 'standard' ? 'text-bg-primary' : 'text-bg-secondary'}`}>
-                        {l.kind === 'standard' ? t('app.forMost') : t('app.fork')}
+            {linesOf(genericForChip(s.chip)).map((l) => {
+              // "for most users" only holds where the line offers a stable version for this chip (INS-82)
+              const stable = hasStable(genericForChip(s.chip!).filter((f) => f.line.id === l.id));
+              return (
+                <div className="col-12 col-md-6" key={l.id}>
+                  <button
+                    type="button"
+                    className="card w-100 text-start h-100 wled-pick"
+                    aria-pressed={s.line === l.id}
+                    onClick={() => set({ step: 3, line: l.id, release: null, fw: null })}
+                  >
+                    <span className="card-body d-grid gap-1">
+                      <span className="d-flex flex-wrap gap-2 align-items-center">
+                        <span className="fw-semibold">{pick(l.name, lang)}</span>
+                        <span
+                          className={`badge ${l.kind !== 'standard' ? 'text-bg-secondary' : stable ? 'text-bg-primary' : 'text-bg-warning'}`}
+                        >
+                          {l.kind !== 'standard' ? t('app.fork') : stable ? t('app.forMost') : t('app.devOnly')}
+                        </span>
+                      </span>
+                      <span className="small text-body-secondary">
+                        {l.kind === 'standard' && !stable ? t('app.devOnlyText', { chip: s.chip }) : pick(l.description, lang)}
+                      </span>
+                      <span className="small text-body-secondary">
+                        {releasesOf(genericForChip(s.chip!).filter((f) => f.line.id === l.id))
+                          .map((r) => r.version)
+                          .join(' · ')}
                       </span>
                     </span>
-                    <span className="small text-body-secondary">{pick(l.description, lang)}</span>
-                    <span className="small text-body-secondary">
-                      {releasesOf(genericForChip(s.chip!).filter((f) => f.line.id === l.id))
-                        .map((r) => r.version)
-                        .join(' · ')}
-                    </span>
-                  </span>
-                </button>
-              </div>
-            ))}
+                  </button>
+                </div>
+              );
+            })}
           </div>
         </>
       )}
@@ -213,11 +222,12 @@ function VersionStep({
   const lang = i18n.language as Lang;
   const list = genericForChip(chip).filter((f) => f.line.id === line);
   const rels = releasesOf(list);
+  const stable = hasStable(list);
   const lineName = list[0] ? pick(list[0].line.name, lang) : line;
   return (
     <>
       <h2 className="h5 mb-1">{t('app.whichVersion', { line: lineName })}</h2>
-      <p className="text-body-secondary">{t('app.whichVersionHint')}</p>
+      <p className="text-body-secondary">{t(stable ? 'app.whichVersionHint' : 'app.whichVersionNoStable', { chip })}</p>
       {rels.map((r, i) => {
         const header =
           i === 0 || rels[i - 1]!.channel !== r.channel ? (
@@ -227,6 +237,8 @@ function VersionStep({
             </h3>
           ) : null;
         const n = list.filter((f) => f.release.id === r.id).length;
+        // without a stable version the hint above cannot point to one: mark the recommended release instead
+        const recommended = !stable && list.some((f) => f.release.id === r.id && f.recommended);
         return (
           <div key={r.id}>
             {header}
@@ -245,7 +257,10 @@ function VersionStep({
                   </span>
                   <span className="d-block small text-body-secondary">{t('app.variantsFor', { count: n, chip })}</span>
                 </span>
-                <ChannelBadge channel={r.channel} />
+                <span className="d-flex flex-wrap gap-2 justify-content-end">
+                  {recommended && <span className="badge text-bg-primary">{t('app.recommended')}</span>}
+                  <ChannelBadge channel={r.channel} />
+                </span>
               </span>
             </button>
           </div>

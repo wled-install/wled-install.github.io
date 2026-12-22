@@ -48,6 +48,9 @@ export function joinFirmwares(catalog: Catalog, index: FirmwareIndex): Firmware[
   });
 }
 
+/** Does the list contain a stable release? (e.g. the official WLED for ESP32-P4 is nightly only so far) */
+export const hasStable = (list: { release: { channel: string } }[]) => list.some((f) => f.release.channel === 'stable');
+
 /** Releases newest first within channel order (stable, nightly, old, experimental). */
 export function sortReleases<T extends { channel: keyof typeof CHANNEL_ORDER; date: string | null; version: string }>(rs: T[]): T[] {
   return [...rs].sort(

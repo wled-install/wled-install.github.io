@@ -26,9 +26,12 @@
     },
     "whichSoftware": "Welche Software für {{chip}}?",
     "forMost": "Für die meisten",
+    "devOnly": "Nur Entwicklungsversion",
+    "devOnlyText": "Für {{chip}} bisher nur als Entwicklungsversion mit eingeschränktem Funktionsumfang.",
     "fork": "Fork",
     "whichVersion": "{{line}}: welche Version?",
     "whichVersionHint": "Im Zweifel die oberste stabile Version.",
+    "whichVersionNoStable": "Für {{chip}} gibt es hier keine stabile Version.",
     "variantsFor_one": "{{count}} Variante für {{chip}}",
     "variantsFor_other": "{{count}} Varianten für {{chip}}",
     "chooseVariant": "Variante wählen",
@@ -64,7 +67,11 @@
     "size": "Größe",
     "partsNote": "Bootloader und Partitionen stammen aus demselben Build wie die Firmware.",
     "wifiAfter": "Nach der Installation WLAN einrichten",
+    "erase": "Flash vorher komplett löschen",
+    "eraseOn": "Einstellungen, Presets und WLAN-Daten auf dem Controller gehen verloren. Empfohlen für Neuinstallationen und beim Wechsel der Variante.",
+    "eraseOff": "Einstellungen, Presets und WLAN-Daten bleiben in der Regel erhalten. Nur für Updates mit derselben Variante.",
     "riskConfirm": "Ich habe verstanden: Diese Version ist nicht final getestet und kann Fehler enthalten.",
+    "riskRequired": "Pflicht: Ohne diese Bestätigung bleiben Installation und Download gesperrt.",
     "role": { "bootloader": "Bootloader", "partitions": "Partitionstabelle", "boot_app0": "boot_app0", "app": "Firmware" },
     "browser": {
       "none": "Installation über USB ist in diesem Browser nicht möglich.",
@@ -154,7 +161,7 @@
         "title": "Controller startet ständig neu oder bleibt dunkel",
         "items": [
           "Falsche Variante erwischt? Bei ESP32-S3 auf OPI oder QSPI und die Flash-Größe achten (Aufdruck auf dem Modul, z. B. „N16R8“ = 16 MB, OPI). Die automatische Erkennung hilft dabei.",
-          "Neu installieren und im Dialog „Gerät löschen“ wählen. Achtung: Dabei gehen die gespeicherten Einstellungen verloren.",
+          "Neu installieren und dabei „Flash vorher komplett löschen“ angehakt lassen. Achtung: Dabei gehen die gespeicherten Einstellungen verloren.",
           "Netzteil prüfen: Zu schwache Versorgung führt zu Neustarts, sobald LEDs leuchten."
         ]
       },
@@ -164,6 +171,7 @@
         "title": "WLAN-Einrichtung erscheint nicht",
         "items": [
           "Controller neu starten und etwa 30 Sekunden warten.",
+          "Wurde ohne Löschen installiert, startet die Einrichtung nicht von selbst: Im Installationsdialog „Connect to Wi-Fi“ wählen.",
           "Alternativ mit dem WLAN „WLED-AP“ verbinden (Passwort wled1234) und im Browser 4.3.2.1 öffnen. Dort das eigene WLAN eintragen."
         ]
       },
@@ -172,8 +180,8 @@
         "chips": "all",
         "title": "Bleiben meine Einstellungen erhalten?",
         "items": [
-          "Beim normalen Update ja. Nur mit „Gerät löschen“ wird alles zurückgesetzt.",
-          "Bei ABC!-Controllern mit empfohlener Firmware sind die passenden Einstellungen bereits in der Firmware enthalten.",
+          "Nur, wenn vor der Installation „Flash vorher komplett löschen“ abgewählt ist, und auch dann nur in der Regel und bei derselben Variante. Sonst wird alles zurückgesetzt.",
+          "Bei ABC!-Controllern mit empfohlener Firmware sind die passenden Einstellungen bereits in der Firmware enthalten. Sie gelten nur, wenn vorher gelöscht wird; sonst bleiben die alten Einstellungen aktiv.",
           "Tipp: Vorher in WLED unter Einstellungen → Sicherheit & Updates eine Sicherung der Konfiguration herunterladen."
         ]
       },

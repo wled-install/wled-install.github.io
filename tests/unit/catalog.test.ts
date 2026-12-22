@@ -44,7 +44,7 @@ describe('data/catalog.json', () => {
 });
 
 describe('data/nightly.json', () => {
-  it('is valid and builds the four nightly lines', () => {
+  it('is valid and builds the five nightly branches', () => {
     const r = validateNightly(JSON.parse(readFileSync('data/nightly.json', 'utf8')));
     if (!r.ok) throw new Error(r.errors.join('\n'));
     expect(r.value.builds.map((b) => `${b.repo}@${b.ref}`)).toEqual([
@@ -52,6 +52,7 @@ describe('data/nightly.json', () => {
       'wled/WLED@main',
       'MoonModules/WLED-MM@mdev',
       'blazoncek/WLED@dev',
+      'troyhacks/WLED@P4_Experimental_Dev',
     ]);
   });
 
@@ -78,6 +79,20 @@ describe('data/nightly.json', () => {
       const boards = Object.fromEntries(b.envs.filter((e) => e.board).map((e) => [e.env, e.board]));
       expect(boards, id).toEqual({ esp32dev_ETH_ABCV43_qio: 'v43', esp32dev_ETH_ABCV57_PSRAM2MB_8MB_qio: 'v57' });
     }
+  });
+
+  it('offers ESP32-P4 nightlies: official WLED without board and Troy for the shield V2 (INS-82)', () => {
+    const r = validateNightly(JSON.parse(readFileSync('data/nightly.json', 'utf8')));
+    if (!r.ok) throw new Error(r.errors.join('\n'));
+    const p4 = r.value.builds.find((x) => x.id === 'wled-main')!.envs.find((e) => e.env === 'esp32p4_16MB')!;
+    expect(p4.board).toBeNull();
+    // the official firmware has no Ethernet on the P4 yet; users must see that before installing
+    expect(p4.label.de).toContain('kein Ethernet');
+    expect(p4.label.en).toContain('no Ethernet');
+    const troy = r.value.builds.find((x) => x.line === 'troy')!;
+    expect(troy.envs.map((e) => [e.env, e.board])).toEqual([['ABC_WLED_ESP32P4_Shield_V2', 'p4v2']]);
+    // the tested version stays the recommendation
+    expect(catalog.boards.find((b) => b.id === 'p4v2')!.recommended).toMatch(/^troy\/14\.5\.1\//);
   });
 
   it('board envs of the override files carry the board name of the catalog as WLED_PRODUCT_NAME', () => {
