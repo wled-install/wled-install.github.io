@@ -5,8 +5,8 @@ import { COUNTER_BOOT_SCRIPT } from '../../src/shared/counterBoot';
 
 const FIRMWARE_COUNT = Object.keys(index.firmwares).length;
 
-async function seriousA11y(page: Page, include = 'html') {
-  const axe = await new AxeBuilder({ page }).include(include).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+async function seriousA11y(page: Page) {
+  const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
   return axe.violations
     .filter((v) => v.impact === 'serious' || v.impact === 'critical')
     .map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(' ')).join(', ')}`);
@@ -82,15 +82,79 @@ for (const lang of ['de', 'en'] as const) {
       await expect(box.locator('label')).toHaveCSS('font-weight', '700');
       await expect(download).toBeDisabled();
       await expect(install).toBeDisabled();
-      expect(await seriousA11y(page, '[data-testid="risk-box"]')).toEqual([]);
+      expect(await seriousA11y(page)).toEqual([]);
       await info.attach('locked', { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' });
       await risk.check();
       await expect(download).toBeEnabled();
       await expect(install).toBeEnabled();
-      expect(await seriousA11y(page, '[data-testid="risk-box"]')).toEqual([]);
+      expect(await seriousA11y(page)).toEqual([]);
       await info.attach('confirmed', { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' });
     });
   }
+}
+
+// whole pages in dark mode (TODO 103); the variant step is covered by the INS-12 test above
+const DARK_VIEWS: Record<string, (page: Page) => Promise<void>> = {
+  'chip and firmware line': async (page) => {
+    await page.goto('/?lang=de&chip=ESP32');
+    await expect(page.getByRole('button', { name: /WLED \(offiziell\)/ })).toBeVisible();
+  },
+  'version step': async (page) => {
+    await page.goto('/?lang=de&chip=ESP32');
+    await page.getByRole('button', { name: /WLED \(offiziell\)/ }).click();
+    await expect(page.getByRole('button', { name: /^17\.0\.0/ })).toBeVisible();
+  },
+  'browser without Web Serial': async (page) => {
+    await page.addInitScript(() => Object.defineProperty(Navigator.prototype, 'serial', { get: () => undefined }));
+    await page.goto('/?lang=de&board=v43');
+    await expect(page.getByText('Installation über USB ist in diesem Browser nicht möglich.')).toBeVisible();
+  },
+  'ABC! board': async (page) => {
+    await page.goto('/?lang=de&board=v57');
+    await expect(page.locator('#erase')).toBeVisible();
+  },
+  'all versions': async (page) => {
+    await page.goto('/?lang=de#versions');
+    await expect(page.getByText('Welche Version gibt es für welchen Chip?')).toBeVisible();
+  },
+  'versions of one chip': async (page) => {
+    await page.goto('/?lang=de#versions');
+    await page.getByRole('button', { name: 'ESP32-S3', exact: true }).click();
+    await page.getByRole('button', { name: /^17\.0\.0/ }).click();
+    await expect(page.locator('#erase')).toBeVisible();
+  },
+  'expert list': async (page) => {
+    await page.goto('/?lang=de#expert');
+    await page.getByRole('searchbox').fill('s3 16 mb');
+    await page.getByRole('button', { name: 'Auswählen', exact: true }).first().click();
+  },
+  'failed detection': async (page) => {
+    await page.addInitScript(() =>
+      Object.defineProperty(Navigator.prototype, 'serial', {
+        get: () => ({ requestPort: () => Promise.reject(new Error('test error')), addEventListener: () => {} }),
+      }),
+    );
+    await page.goto('/?lang=de');
+    await page.locator('.wled-detect').getByRole('button').click();
+    await expect(page.getByText(/test error/)).toBeVisible();
+  },
+  help: async (page) => {
+    await page.goto('/?lang=de&chip=ESP32-S3');
+    await page.getByRole('button', { name: 'Hilfe' }).click();
+    await expect(page.getByText('wichtig für ESP32-S3')).toBeVisible();
+  },
+};
+for (const [name, open] of Object.entries(DARK_VIEWS)) {
+  test(`dark mode is readable: ${name}`, async ({ page }, info) => {
+    await page.addInitScript(() => localStorage.setItem('wled-theme', 'dark'));
+    await open(page);
+    await page.mouse.move(0, 0); // hover colours would hide a problem
+    await info.attach('dark', {
+      body: await page.screenshot({ fullPage: true, path: info.outputPath('dark.png') }),
+      contentType: 'image/png',
+    });
+    expect(await seriousA11y(page)).toEqual([]);
+  });
 }
 
 test('all versions tab and expert list', async ({ page }) => {

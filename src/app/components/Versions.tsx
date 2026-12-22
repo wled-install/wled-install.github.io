@@ -179,7 +179,7 @@ export function Versions({ support, onHelp }: { support: UsbSupport; onHelp: () 
                                 >
                                   {r.version}
                                   {rec ? ' ★' : ''}
-                                  {r.date && <span className="d-block small opacity-75">{fmtDate(r.date, lang)}</span>}
+                                  {r.date && <span className="d-block small">{fmtDate(r.date, lang)}</span>}
                                 </button>
                               );
                             }) || null}

@@ -76,3 +76,43 @@
     list-style: none;
   }
 }
+
+// Readable contrast in dark mode (WCAG AA, TODO 103). Bootstrap sets these with !important or with
+// fixed colours, so they do not follow the lighter dark-mode tokens in shared.scss.
+[data-bs-theme='dark'] {
+  .text-bg-primary {
+    color: #0a1630 !important;
+  }
+  .text-success {
+    color: var(--bs-success-text-emphasis) !important;
+  }
+  .text-danger {
+    color: var(--bs-danger-text-emphasis) !important;
+  }
+  .btn-outline-primary {
+    --bs-btn-color: #9dbdff;
+    --bs-btn-border-color: #6b9cff;
+    --bs-btn-hover-bg: #6b9cff;
+    --bs-btn-hover-border-color: #6b9cff;
+    --bs-btn-hover-color: #0a1630;
+    --bs-btn-active-bg: #8ab0ff;
+    --bs-btn-active-border-color: #8ab0ff;
+    --bs-btn-active-color: #0a1630;
+    --bs-btn-disabled-color: #9dbdff;
+    --bs-btn-disabled-border-color: #6b9cff;
+    --bs-btn-focus-shadow-rgb: 107, 156, 255;
+  }
+  // selected filter in "all versions": the dark button would vanish on the dark page
+  .btn-dark {
+    --bs-btn-bg: #dee2e6;
+    --bs-btn-border-color: #dee2e6;
+    --bs-btn-color: #111;
+    --bs-btn-hover-bg: #f8f9fa;
+    --bs-btn-hover-border-color: #f8f9fa;
+    --bs-btn-hover-color: #111;
+    --bs-btn-active-bg: #f8f9fa;
+    --bs-btn-active-border-color: #f8f9fa;
+    --bs-btn-active-color: #111;
+    --bs-btn-focus-shadow-rgb: 222, 226, 230;
+  }
+}
