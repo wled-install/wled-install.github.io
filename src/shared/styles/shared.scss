@@ -104,9 +104,32 @@ $enable-shadows: false;
 .wled-carousel {
   max-width: 900px;
   margin: 0 auto;
+  // same height for every slide (aspect-ratio of the first picture, set in ShopCarousel.tsx);
+  // white like the pictures, so slightly different proportions do not show
+  .wled-carousel-viewport {
+    position: relative;
+    background: #fff;
+    border-radius: 0.5rem;
+  }
+  // visibility (not only opacity) keeps inactive slides out of the tab order and the accessibility tree
+  .wled-carousel-slide {
+    position: absolute;
+    inset: 0;
+    border-radius: 0.5rem;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.7s ease-in-out,
+      visibility 0.7s;
+    &.active {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
   img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: contain;
     border-radius: 0.5rem;
     display: block;
   }
