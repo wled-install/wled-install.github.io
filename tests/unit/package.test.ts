@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { assemblePackage, PackageError } from '../../src/core/firmware/package';
+import { assemblePackage, githubRepo, PackageError } from '../../src/core/firmware/package';
 import { BA, BL, image, meta, PT, table, v43Input, V43_DEFINES } from './fixtures';
 
 describe('assemblePackage', () => {
@@ -22,6 +22,27 @@ describe('assemblePackage', () => {
     });
     expect(r.files.map((f) => f.name).sort()).toEqual(['boot_app0.bin', 'bootloader.bin', 'firmware.bin', 'partitions.bin']);
     expect(r.warnings).toEqual([]);
+  });
+
+  it('names the checkout as source, not the update repository WLED_REPO of the firmware', () => {
+    const commit = '0123456789abcdef0123456789abcdef01234567';
+    const repo = (git?: Parameters<typeof assemblePackage>[0]['git']) => assemblePackage(v43Input(git ? { git } : {})).info.repo;
+    expect(repo({ repo: 'wled/WLED', tag: 'v16.1.0', commit })).toBe('wled/WLED');
+    expect(repo({ repo: null, commit })).toBeNull(); // the page then names the repository of the line
+    expect(repo(undefined)).toBe('wled-install/WLED');
+  });
+
+  it('reads owner/name from GitHub remotes only', () => {
+    for (const url of [
+      'https://github.com/wled/WLED.git',
+      'https://github.com/wled/WLED',
+      'https://github.com/wled/WLED/',
+      'git@github.com:wled/WLED.git',
+      'ssh://git@github.com/wled/WLED.git',
+    ])
+      expect(githubRepo(url), url).toBe('wled/WLED');
+    for (const url of [null, '', 'https://gitlab.com/wled/WLED.git', 'https://example.com/github.com/wled/WLED', 'C:/repos/WLED'])
+      expect(githubRepo(url)).toBeNull();
   });
 
   it('does not depend on the order or names of the flash images', () => {

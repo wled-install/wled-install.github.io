@@ -78,7 +78,7 @@
       },
       "featured": true,
       "image": "v43",
-      "recommended": "wled/16.0.1/ESP32_ETH_audioreactive_ABCV43_qio"
+      "recommended": "wled/16.1.0/ESP32_ETH_audioreactive_ABCV43_qio"
     },
     {
       "id": "v57",
@@ -90,7 +90,7 @@
       },
       "featured": true,
       "image": "v57",
-      "recommended": "wled/16.0.1/ESP32_ETH_audioreactive_ABCV57_PSRAM2MB_8MB_qio"
+      "recommended": "wled/16.1.0/ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio"
     },
     {
       "id": "v73",
@@ -102,7 +102,7 @@
       },
       "featured": true,
       "image": "v73",
-      "recommended": "wled/16.0.1/ESP32_audioreactive_ABCV73_qio"
+      "recommended": "wled/16.1.0/ESP32_audioreactive_ABCV73_qio"
     },
     {
       "id": "v47",
@@ -138,6 +138,14 @@
       "line": "troy",
       "version": "14.5.1",
       "channel": "exp",
+      "date": null,
+      "note": null
+    },
+    {
+      "id": "wled-16.1.0-stable",
+      "line": "wled",
+      "version": "16.1.0",
+      "channel": "stable",
       "date": null,
       "note": null
     },
@@ -218,6 +226,56 @@
         "manifest": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Troys_experimental_fork_MM_14_5_1_WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2.json",
         "manifest_noimprov": "/manifest_dir/manifest_Recommended_for_ABC_WLED_controllers_shop_myhomecontrol_de_wled_shop_Troys_experimental_fork_MM_14_5_1_WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V2_noimprov.json"
       }
+    },
+    {
+      "id": "wled/16.1.0/ESP32_audioreactive_ABCV73_qio",
+      "release": "wled-16.1.0-stable",
+      "board": "v73",
+      "label": {
+        "de": "WLED Controller mini V73, ESP32, 5–24 V, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller mini V73, ESP32, 5-24V, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": null
+    },
+    {
+      "id": "wled/16.1.0/ESP32_ETH_DMX_ABCV43_qio",
+      "release": "wled-16.1.0-stable",
+      "board": "v43",
+      "label": {
+        "de": "WLED Controller V43, ESP32, 5–24 V, Ethernet, DMX-Ausgang an GPIO 32",
+        "en": "WLED Controller V43, ESP32, 5-24V, Ethernet, DMX out on pin 32"
+      },
+      "legacy": null
+    },
+    {
+      "id": "wled/16.1.0/ESP32_ETH_audioreactive_ABCV43_qio",
+      "release": "wled-16.1.0-stable",
+      "board": "v43",
+      "label": {
+        "de": "WLED Controller V43, ESP32, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V43, ESP32, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": null
+    },
+    {
+      "id": "wled/16.1.0/ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+      "release": "wled-16.1.0-stable",
+      "board": "v57",
+      "label": {
+        "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In)",
+        "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In)"
+      },
+      "legacy": null
+    },
+    {
+      "id": "wled/16.1.0/ESP32_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio",
+      "release": "wled-16.1.0-stable",
+      "board": "v57",
+      "label": {
+        "de": "WLED Controller V57 mit iMOSFET-Schalter, ESP32 + 2 MB PSRAM, 5–24 V, Ethernet, Audio Reactive (Mikrofon oder Line-In), MultiRelay",
+        "en": "WLED Controller V57 incl. iMOSFET switch, ESP32 + 2MB PSRAM, 5-24V, Ethernet, Audio Reactive (Mic. or Line-In), MultiRelay"
+      },
+      "legacy": null
     },
     {
       "id": "wled/16.0.1/ESP32_audioreactive_ABCV73_qio",

@@ -31,10 +31,10 @@ describe('data/catalog.json', () => {
     expect(site.firmwares.find((f) => f.release === 'wled-16x-nightly' && f.id.includes('ABCV57'))?.board).toBe('v57');
   });
 
-  it('contains all 84 migrated firmwares (46 in the catalog, 38 nightly)', () => {
-    expect(catalog.firmwares.length).toBe(46);
-    expect(site.firmwares.length).toBe(84);
-    expect(Object.keys(index.firmwares).length).toBe(84);
+  it('contains the 84 migrated firmwares (46 in the catalog, 38 nightly) and the 5 ABC! firmwares of 16.1.0', () => {
+    expect(catalog.firmwares.length).toBe(51);
+    expect(site.firmwares.length).toBe(89);
+    expect(Object.keys(index.firmwares).length).toBe(89);
   });
 
   it('merged with the nightly entries is still valid', () => {

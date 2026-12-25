@@ -33,14 +33,14 @@ test('ABC! board shows the recommended firmware', async ({ page }) => {
   await page.getByRole('button', { name: /ABC! WLED Controller V57/ }).click();
   const panel = page.getByRole('region', { name: 'Über USB installieren' }).first();
   await expect(panel.getByText('Empfohlen', { exact: true })).toBeVisible();
-  await expect(panel.getByRole('heading', { name: /16\.0\.1/ })).toBeVisible();
+  await expect(panel.getByRole('heading', { name: /16\.1\.0/ })).toBeVisible();
   // the MultiRelay build is its own variant, recognisable by its feature tag
-  const multiRelay = page.getByRole('radio', { name: /16\.0\.1.*MultiRelay/ });
+  const multiRelay = page.getByRole('radio', { name: /16\.1\.0.*MultiRelay/ });
   await expect(multiRelay).toHaveCount(1);
   await multiRelay.check();
   await expect(panel.getByText('MultiRelay', { exact: true })).toBeVisible();
   await page
-    .getByRole('radio', { name: /16\.0\.1/ })
+    .getByRole('radio', { name: /16\.1\.0/ })
     .first()
     .check();
   expect(await seriousA11y(page)).toEqual([]);

@@ -49,6 +49,7 @@ export function meta(defines: [string, string | true][], images: [number, string
     env: 'esp32dev_ABCV43_qio',
     defines: new Map(defines),
     flashImages: images.map(([offset, path]) => ({ offset, path })),
+    usermods: [],
     progPath: null,
   };
 }

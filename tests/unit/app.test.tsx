@@ -72,7 +72,7 @@ describe('data', () => {
   });
   it('search finds variants by chip, size and board', () => {
     expect(firmwares.filter((f) => ['s3', '16', 'mb'].every((x) => searchText(f, 'de').includes(x))).length).toBeGreaterThan(0);
-    expect(firmwares.filter((f) => searchText(f, 'de').includes('v57')).length).toBe(5);
+    expect(firmwares.filter((f) => searchText(f, 'de').includes('v57')).length).toBe(7);
   });
 });
 
@@ -91,7 +91,7 @@ describe('install page', () => {
     const panel = screen.getByRole('region', { name: 'Über USB installieren' });
     expect(within(panel).getByText('Empfohlen')).toBeInTheDocument();
     expect(within(panel).getByText(/Einstellungen für dieses Board sind bereits enthalten/)).toBeInTheDocument();
-    expect(within(panel).getByRole('heading', { name: /16\.0\.1/ })).toBeInTheDocument();
+    expect(within(panel).getByRole('heading', { name: /16\.1\.0/ })).toBeInTheDocument();
   });
 
   it('chip path: software → version → variant', () => {
@@ -143,9 +143,9 @@ describe('install page', () => {
     fireEvent.click(screen.getByRole('button', { name: /ABC! WLED Controller V43/ }));
     const warning = screen.getByTestId('source-warning');
     expect(warning).toHaveTextContent(
-      /^Achtung: Diese Software wurde automatisch aus dem Open-Source-Projekt wled\/WLED \(16\.0\.1\) gebaut/,
+      /^Achtung: Diese Software wurde automatisch aus dem Open-Source-Projekt wled\/WLED \(v16\.1\.0\) gebaut/,
     );
-    expect(within(warning).getByRole('link', { name: 'wled/WLED' })).toHaveAttribute('href', 'https://github.com/wled/WLED');
+    expect(within(warning).getByRole('link', { name: 'wled/WLED' })).toHaveAttribute('href', 'https://github.com/wled/WLED/tree/v16.1.0');
     expect(document.body.textContent).not.toContain('{{source}}');
     expect(document.body.textContent).not.toContain('Aircoookie');
   });

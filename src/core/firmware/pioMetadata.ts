@@ -14,6 +14,8 @@ export interface PioEnvMetadata {
   /** "espressif32" style platform guess is NOT made here; the caller knows from flash images / header */
   defines: Map<string, string | true>;
   flashImages: PioFlashImage[];
+  /** folder names of the WLED usermods linked into the build (WLED 16: `custom_usermods`), from the include paths */
+  usermods: string[];
   /** path of firmware.elf; firmware.bin lies next to it */
   progPath: string | null;
 }
@@ -41,6 +43,12 @@ function parseOffset(o: unknown): number {
   throw new Error(`Ungültige Flash-Adresse in den Metadaten: ${String(o)}`);
 }
 
+/** "includes" is an object of path lists (build, compatlib, toolchain) */
+function includePaths(o: unknown): string[] {
+  if (typeof o === 'string') return [o];
+  return o && typeof o === 'object' ? Object.values(o).flatMap(includePaths) : [];
+}
+
 export function parseEnvMetadata(stdout: string, env: string): PioEnvMetadata {
   const root = extractJson(stdout) as Record<string, unknown>;
   const e = root[env] as Record<string, unknown> | undefined;
@@ -52,7 +60,12 @@ export function parseEnvMetadata(stdout: string, env: string): PioEnvMetadata {
   }
   const extra = (e.extra as { flash_images?: { offset: unknown; path: unknown }[] } | undefined) ?? {};
   const flashImages = (extra.flash_images ?? []).map((i) => ({ offset: parseOffset(i.offset), path: String(i.path) }));
-  return { env, defines, flashImages, progPath: typeof e.prog_path === 'string' ? e.prog_path : null };
+  const usermods = new Set<string>();
+  for (const p of includePaths(e.includes)) {
+    const name = /[\\/]usermods[\\/]([^\\/]+)/.exec(p)?.[1];
+    if (name) usermods.add(name);
+  }
+  return { env, defines, flashImages, usermods: [...usermods].sort(), progPath: typeof e.prog_path === 'string' ? e.prog_path : null };
 }
 
 /**
@@ -69,8 +82,15 @@ export const FEATURE_FLAGS: Readonly<Record<string, string>> = {
   // BOARD_HAS_PSRAM (has its own field "psram" in build-info.json)
 };
 
-export function featuresFromDefines(defines: Map<string, string | true>): string[] {
+/**
+ * Usermods without a flag of their own since WLED 16. audioreactive is not listed on purpose: it is part of nearly
+ * every build, UM_AUDIOREACTIVE_ENABLE tells whether it is set up.
+ */
+export const FEATURE_USERMODS: Readonly<Record<string, string>> = { multi_relay: 'multi_relay' };
+
+export function featuresOf({ defines, usermods }: Pick<PioEnvMetadata, 'defines' | 'usermods'>): string[] {
   const out = new Set<string>();
+  for (const name of usermods) if (FEATURE_USERMODS[name]) out.add(FEATURE_USERMODS[name]);
   for (const [flag, feature] of Object.entries(FEATURE_FLAGS)) if (defines.has(flag)) out.add(feature);
   return [...out].sort();
 }

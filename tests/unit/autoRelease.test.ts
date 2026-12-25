@@ -162,8 +162,8 @@ describe('autoEntries', () => {
   });
 
   it('creates a stable release for a new version', () => {
-    const r = autoEntries(nightly, [pkg({ version: '16.1.0', tag: 'v16.1.0' })], catalog);
-    expect(r.releases).toEqual([{ id: 'wled-16.1.0-stable', line: 'wled', version: '16.1.0', channel: 'stable', date: null, note: null }]);
+    const r = autoEntries(nightly, [pkg({ version: '16.9.0', tag: 'v16.9.0' })], catalog);
+    expect(r.releases).toEqual([{ id: 'wled-16.9.0-stable', line: 'wled', version: '16.9.0', channel: 'stable', date: null, note: null }]);
   });
 
   it('ignores packages without tag, of another line, with unknown env, or listed in catalog.json', () => {
@@ -176,22 +176,22 @@ describe('autoEntries', () => {
 
 describe('release targets of the watcher', () => {
   it('turns own release tags of new versions into targets, nothing else', () => {
-    const t = releaseTargets(catalog, nightly, ['wled-16.1.0-stable', 'wled-15.0.0-stable', 'random', 'mm-16.1.0-stable']);
-    expect(t.get('wled-16.1.0-stable')).toMatchObject({ kind: 'auto', version: '16.1.0' });
+    const t = releaseTargets(catalog, nightly, ['wled-16.9.0-stable', 'wled-15.0.0-stable', 'random', 'mm-16.9.0-stable']);
+    expect(t.get('wled-16.9.0-stable')).toMatchObject({ kind: 'auto', version: '16.9.0' });
     expect(t.has('wled-15.0.0-stable')).toBe(false); // older than "since"
     expect(t.has('random')).toBe(false);
-    expect(t.has('mm-16.1.0-stable')).toBe(false); // no watcher for the line
-    expect(isPrerelease(t.get('wled-16.1.0-stable')!)).toBe(false);
+    expect(t.has('mm-16.9.0-stable')).toBe(false); // no watcher for the line
+    expect(isPrerelease(t.get('wled-16.9.0-stable')!)).toBe(false);
     expect(parseAutoRelease(nightly, 'wled-16.0.1-stable')?.version).toBe('16.0.1');
   });
 
   it('accepts watcher packages in the catalog release and in new releases, rejects foreign ones', () => {
-    const t = releaseTargets(catalog, nightly, ['wled-16.1.0-stable']);
+    const t = releaseTargets(catalog, nightly, ['wled-16.9.0-stable']);
     expect(checkTarget(t.get('wled-16.0.1-stable')!, info({}), catalog, nightly)).toEqual({ path: 'wled/16.0.1/ESP32', errors: [] });
     expect(checkTarget(t.get('wled-16.0.1-stable')!, info({}), catalog).errors.join()).toMatch(/kein Katalogeintrag/);
-    const n = t.get('wled-16.1.0-stable')!;
-    expect(checkTarget(n, info({ version: '16.1.0', tag: 'v16.1.0' }), catalog, nightly).errors).toEqual([]);
-    expect(checkTarget(n, info({ version: '16.1.0', tag: null }), catalog, nightly).errors.join()).toMatch(/nicht vom Release-Wächter/);
+    const n = t.get('wled-16.9.0-stable')!;
+    expect(checkTarget(n, info({ version: '16.9.0', tag: 'v16.9.0' }), catalog, nightly).errors).toEqual([]);
+    expect(checkTarget(n, info({ version: '16.9.0', tag: null }), catalog, nightly).errors.join()).toMatch(/nicht vom Release-Wächter/);
     expect(checkTarget(n, info({ version: '16.0.1' }), catalog, nightly).errors.join()).toMatch(/passt nicht/);
     expect(matchWatch(nightly, 'wled', info({ env: 'nodemcuv2', release_name: 'ESP8266' }))?.env.label.en).toMatch(/ESP8266/);
   });
@@ -200,8 +200,14 @@ describe('release targets of the watcher', () => {
 describe('nightly built on the commit of a release (v16.1.0 = 16_x on 2026-12-25)', () => {
   const release = info({ version: '16.1.0', tag: 'v16.1.0', branch: null });
   const nightlyInfo = info({ version: '16.1.0', tag: 'v16.1.0', branch: '16_x', built_at: '2026-12-25T09:08:50Z' });
-  const targets = releaseTargets(catalog, nightly, ['wled-16.1.0-stable']);
-  const check = (tag: string, i: BuildInfo) => checkTarget(targets.get(tag)!, i, catalog, nightly);
+  // state of that day: 16.1.0 had no entry in the catalog yet
+  const before: Catalog = {
+    ...catalog,
+    releases: catalog.releases.filter((r) => r.id !== 'wled-16.1.0-stable'),
+    firmwares: catalog.firmwares.filter((f) => f.release !== 'wled-16.1.0-stable'),
+  };
+  const targets = releaseTargets(before, nightly, ['wled-16.1.0-stable']);
+  const check = (tag: string, i: BuildInfo) => checkTarget(targets.get(tag)!, i, before, nightly);
 
   it('gets its own folder', () => {
     const a = check('wled-16.1.0-stable', release);
@@ -219,12 +225,16 @@ describe('nightly built on the commit of a release (v16.1.0 = 16_x on 2026-12-25
     expect(nightlyEntries(nightly, packages).firmwares.map((f) => [f.id, f.release])).toEqual([
       ['wled/16.1.0-wled-16x/ESP32', 'wled-16x-nightly'],
     ]);
-    expect(autoEntries(nightly, packages, catalog).firmwares.map((f) => [f.id, f.release])).toEqual([
+    expect(autoEntries(nightly, packages, before).firmwares.map((f) => [f.id, f.release])).toEqual([
       ['wled/16.1.0/ESP32', 'wled-16.1.0-stable'],
     ]);
   });
 
   it('is not accepted as a release build', () => {
     expect(check('wled-16.1.0-stable', nightlyInfo).errors.join()).toMatch(/nicht vom Release-Wächter.*Branch "16_x"/);
+    // nor with the ABC! firmwares of 16.1.0 in the catalog
+    const now = releaseTargets(catalog, nightly, []).get('wled-16.1.0-stable')!;
+    expect(checkTarget(now, nightlyInfo, catalog, nightly).errors).not.toEqual([]);
+    expect(checkTarget(now, release, catalog, nightly)).toEqual({ path: 'wled/16.1.0/ESP32', errors: [] });
   });
 });

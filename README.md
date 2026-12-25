@@ -45,6 +45,19 @@ npm run package-firmware -- <wled-ordner> <env> --zip zips    # 1. paketieren
 npm run upload-firmware -- wled-16.0.1-stable zips --deploy   # 2. prüfen, hochladen, Deploy starten
 ```
 
+ABC!-Firmware für ein neues stabiles Release bauen (Envs und Quelltext-Änderungen liegen unter `nightly/`):
+
+```
+git clone --depth 1 --branch v16.1.0 https://github.com/wled/WLED.git <wled-ordner>
+cd <wled-ordner>
+git apply <install-repo>/nightly/patches/abc-ui.patch         # Oberfläche: keine Hintergrundbilder von fremden Seiten, kein Upgrade-Bericht, Update-Link auf wled-install
+git apply <install-repo>/nightly/patches/dmx-gpio32.patch     # nur für die DMX-Variante der V43, in einem eigenen Ordner
+copy <install-repo>\nightly\wled-release-abc.ini platformio_override.ini
+pio run -e esp32dev_ABCV43_qio                                # danach paketieren wie oben
+```
+
+Passt ein Patch nicht mehr, bricht `git apply` ab; dann den Patch an die neue Version anpassen. Reihenfolge beim Veröffentlichen: Katalogeintrag und Pakete gehören zusammen. Erst hochladen, dann sofort den PR mit dem Katalogeintrag mergen; dazwischen schlägt ein Deploy fehl (die Seite bleibt unverändert).
+
 Ausweichweg ohne gh CLI für Schritt 2: im Browser Release öffnen → „Edit“ → ZIPs hineinziehen → Actions → Deploy → „Run workflow“. Neue Versionen oder Varianten brauchen vorher einen Eintrag in `data/catalog.json`.
 
 ## Alte Adressen

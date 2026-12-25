@@ -1,0 +1,39 @@
+diff --git a/wled00/src/dependencies/dmx/SparkFunDMX.cpp b/wled00/src/dependencies/dmx/SparkFunDMX.cpp
+index 7d7da192..8ccb4a20 100644
+--- a/wled00/src/dependencies/dmx/SparkFunDMX.cpp
++++ b/wled00/src/dependencies/dmx/SparkFunDMX.cpp
+@@ -32,7 +32,7 @@ Distributed as-is; no warranty is given.
+ 
+ static const int enablePin = -1;		// disable the enable pin because it is not needed
+ static const int rxPin = -1;       // disable the receiving pin because it is not needed - softhack007: Pin=-1 means "use default" not "disable"
+-static const int txPin = 2;        // transmit DMX data over this pin (default is pin 2)
++static const int txPin = 32;        // transmit DMX data over this pin (default is pin 2)
+ 
+ //DMX value array and size. Entry 0 will hold startbyte, so we need 512+1 elements
+ static uint8_t dmxData[dmxMaxChannel+1] = { 0 };
+diff --git a/wled00/wled.cpp b/wled00/wled.cpp
+index 458a2b4b..83d4eb99 100644
+--- a/wled00/wled.cpp
++++ b/wled00/wled.cpp
+@@ -449,7 +449,7 @@ void WLED::setup()
+   PinManager::allocatePin(hardwareTX, true, PinOwner::DebugOut); // TX (GPIO1 on ESP32) reserved for debug output
+ #endif
+ #ifdef WLED_ENABLE_DMX //reserve GPIO2 as hardcoded DMX pin
+-  PinManager::allocatePin(2, true, PinOwner::DMX);
++  PinManager::allocatePin(32, true, PinOwner::DMX);
+ #endif
+ 
+   DEBUG_PRINTF_P("heap %u\n", getFreeHeapSize());
+diff --git a/wled00/xml.cpp b/wled00/xml.cpp
+index 1b5d0e11..274eb9a6 100644
+--- a/wled00/xml.cpp
++++ b/wled00/xml.cpp
+@@ -123,7 +123,7 @@ static void appendGPIOinfo(Print& settingsScript)
+   }
+   #ifdef WLED_ENABLE_DMX
+   if (!firstPin) settingsScript.print(',');
+-  settingsScript.print(2); // DMX hardcoded pin
++  settingsScript.print(32); // DMX hardcoded pin
+   firstPin = false;
+   #endif
+   #if defined(WLED_DEBUG) && !defined(WLED_DEBUG_HOST)

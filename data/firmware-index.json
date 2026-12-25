@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:55:56.552Z",
+ "generated": "2026-12-25T14:53:34.402Z",
  "firmwares": {
   "troy/14.5.1/WLED_MM_esp32p4_8MB_ABCVP4-SHIELD-V1": {
    "schema": 1,
@@ -102,6 +102,291 @@
      "offset": 65536,
      "size": 2321312,
      "sha256": "00ec43417a011a005558942bca02eb1cfcaff1dc812631667192a21735d7048f"
+    }
+   ]
+  },
+  "wled/16.1.0/ESP32_audioreactive_ABCV73_qio": {
+   "schema": 1,
+   "source": "pio",
+   "env": "esp32dev_ABCV73",
+   "release_name": "ESP32_audioreactive_ABCV73_qio",
+   "product_name": "ABC! WLED Controller mini V73",
+   "version": "16.1.0",
+   "repo": "wled/WLED",
+   "branch": null,
+   "tag": "v16.1.0",
+   "commit": "3104d5cc867b157d5836928af32085ca66786e32",
+   "built_at": "2026-12-25T14:30:58.310Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "psram": false,
+   "features": [
+    "audioreactive"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17344,
+     "sha256": "6a7c18dc65ea9d1db80ec00ca29a5b2fa7a22ea54139223d5f98bc4805e4ccd0"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1300992,
+     "sha256": "c8691b8f9c25d87bcd87f2db7f0d1b1923d0182db150273797714f16c266189d"
+    }
+   ]
+  },
+  "wled/16.1.0/ESP32_ETH_DMX_ABCV43_qio": {
+   "schema": 1,
+   "source": "pio",
+   "env": "esp32dev_ABCV43_qio_DMX_OUTPUT32",
+   "release_name": "ESP32_ETH_DMX_ABCV43_qio",
+   "product_name": "ABC! WLED Controller V43",
+   "version": "16.1.0",
+   "repo": "wled/WLED",
+   "branch": null,
+   "tag": "v16.1.0",
+   "commit": "3104d5cc867b157d5836928af32085ca66786e32",
+   "built_at": "2026-12-25T14:52:10.472Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "psram": false,
+   "features": [
+    "dmx",
+    "ethernet"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17344,
+     "sha256": "6a7c18dc65ea9d1db80ec00ca29a5b2fa7a22ea54139223d5f98bc4805e4ccd0"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1310592,
+     "sha256": "da329bcf87d8996856419a8b8f5dfcc6ae7cba5f6bdee23e62533f91a890eb74"
+    }
+   ]
+  },
+  "wled/16.1.0/ESP32_ETH_audioreactive_ABCV43_qio": {
+   "schema": 1,
+   "source": "pio",
+   "env": "esp32dev_ABCV43_qio",
+   "release_name": "ESP32_ETH_audioreactive_ABCV43_qio",
+   "product_name": "ABC! WLED Controller V43",
+   "version": "16.1.0",
+   "repo": "wled/WLED",
+   "branch": null,
+   "tag": "v16.1.0",
+   "commit": "3104d5cc867b157d5836928af32085ca66786e32",
+   "built_at": "2026-12-25T14:30:57.475Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 4,
+    "min_mb": 4,
+    "mode": "dio",
+    "freq": "40m"
+   },
+   "idf": "4.4.8.240628",
+   "psram": false,
+   "features": [
+    "audioreactive",
+    "ethernet"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17344,
+     "sha256": "6a7c18dc65ea9d1db80ec00ca29a5b2fa7a22ea54139223d5f98bc4805e4ccd0"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "ab7a19ebb0ea19e684687802f2d8f199225a270c6b7dd72d73e8a8876f382e73"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1305296,
+     "sha256": "79c93b3216a5a7810e5b9f8625d202579b1b229f3fde4c7b37b0854b51840bcb"
+    }
+   ]
+  },
+  "wled/16.1.0/ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio": {
+   "schema": 1,
+   "source": "pio",
+   "env": "esp32dev_ETH_ABCV57_PSRAM2MB_8MB_qio",
+   "release_name": "ESP32_audioreactive_ABCV57_PSRAM2MB_8MB_qio",
+   "product_name": "ABC! WLED Controller V57",
+   "version": "16.1.0",
+   "repo": "wled/WLED",
+   "branch": null,
+   "tag": "v16.1.0",
+   "commit": "3104d5cc867b157d5836928af32085ca66786e32",
+   "built_at": "2026-12-25T14:51:53.253Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "psram": true,
+   "features": [
+    "audioreactive",
+    "ethernet"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17376,
+     "sha256": "b421afde1133492cfa4f94a11c4f85efd64febb062ff297be093ed1e66a7dea5"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "e8aa17f1c41de77622bf54b393d470f9d01163e66852709f9573e425f9cc6eb8"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1305632,
+     "sha256": "e9b345f826b5286cdeced23b481cb3c061cfd705e66b1be820979d947cbc2110"
+    }
+   ]
+  },
+  "wled/16.1.0/ESP32_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio": {
+   "schema": 1,
+   "source": "pio",
+   "env": "esp32dev_ETH_ABCV57_PSRAM2MB_MRU_8MB_qio",
+   "release_name": "ESP32_audioreactive_ABCV57_PSRAM2MB_MRU_8MB_qio",
+   "product_name": "ABC! WLED Controller V57",
+   "version": "16.1.0",
+   "repo": "wled/WLED",
+   "branch": null,
+   "tag": "v16.1.0",
+   "commit": "3104d5cc867b157d5836928af32085ca66786e32",
+   "built_at": "2026-12-25T14:52:12.288Z",
+   "chip": "ESP32",
+   "flash": {
+    "size_mb": 8,
+    "min_mb": 8,
+    "mode": "dio",
+    "freq": "80m"
+   },
+   "idf": "4.4.8.240628",
+   "psram": true,
+   "features": [
+    "audioreactive",
+    "ethernet",
+    "multi_relay"
+   ],
+   "app_offset": 65536,
+   "parts": [
+    {
+     "role": "bootloader",
+     "file": "bootloader.bin",
+     "offset": 4096,
+     "size": 17376,
+     "sha256": "b421afde1133492cfa4f94a11c4f85efd64febb062ff297be093ed1e66a7dea5"
+    },
+    {
+     "role": "partitions",
+     "file": "partitions.bin",
+     "offset": 32768,
+     "size": 3072,
+     "sha256": "e8aa17f1c41de77622bf54b393d470f9d01163e66852709f9573e425f9cc6eb8"
+    },
+    {
+     "role": "boot_app0",
+     "file": "boot_app0.bin",
+     "offset": 57344,
+     "size": 8192,
+     "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+     "role": "app",
+     "file": "firmware.bin",
+     "offset": 65536,
+     "size": 1314208,
+     "sha256": "5332ce1b8d84c2ced7cd84bb367992f0a8afbfd043db991248466291a5ac9f17"
     }
    ]
   },

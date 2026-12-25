@@ -1,0 +1,208 @@
+diff --git a/wled00/data/index.js b/wled00/data/index.js
+index 6247d0cf..066c3d62 100644
+--- a/wled00/data/index.js
++++ b/wled00/data/index.js
+@@ -34,16 +34,9 @@ var cfg = {
+ 		  labels:true, pcmbot:false, pid:true, seglen:false, segpwr:false, segexp:false,
+ 		  css:true, hdays:false, fxdef:true, on:0, off:0, idsort: false}
+ };
++// ABC!: no built-in holiday images from other websites; an own /holidays.json still works
+ // [year (0 for any year), month, day, duration in days, image url]
+-var hol = [
+-	[0, 12, 24, 4, "https://aircoookie.github.io/xmas.png"],		// christmas
+-	[0, 3, 17, 1, "https://images.alphacoders.com/491/491123.jpg"],	// st. Patrick's day
+-	[2027, 3, 28, 2, "https://aircoookie.github.io/easter.png"],	// easter 2027
+-	[2028, 4, 16, 2, "https://aircoookie.github.io/easter.png"],	// easter 2028
+-	//[2029, 4, 1, 2, "https://aircoookie.github.io/easter.png"],	// easter 2029
+-	[0, 7, 4, 1, "https://images.alphacoders.com/516/516792.jpg"],	// 4th of July
+-	[0, 1, 1, 1, "https://images.alphacoders.com/119/1198800.jpg"]	// new year
+-];
++var hol = [];
+ 
+ // load iro.js sequentially to avoid 503 errors, retries until successful
+ (function loadIro() {
+@@ -191,7 +184,7 @@ function loadBg() {
+ 	const { url: iUrl, rnd: iRnd } = cfg.theme.bg;
+ 	const bg = gId('bg');
+ 	const img = d.createElement("img");
+-	img.src = iUrl;
++	img.src = iRnd ? "" : iUrl;	// ABC!: own images only, no random image from picsum.photos
+ 	if (!iUrl || iRnd) {
+ 		const today = new Date();
+ 		for (const holiday of (hol || [])) {
+@@ -682,7 +675,7 @@ function parseInfo(i) {
+ //		gId("filterFreq").classList.add("hide"); hideModes(" ♫"); // hide frequency reactive effects
+ //	}
+ 	// Check for version upgrades on page load
+-	checkVersionUpgrade(i);
++	//checkVersionUpgrade(i);
+ }
+ 
+ //https://stackoverflow.com/questions/2592092/executing-script-elements-inserted-with-innerhtml
+@@ -3374,24 +3367,15 @@ function checkVersionUpgrade(info) {
+ 
+ 			if (storedVersion && storedVersion !== currentVersion) {
+ 				// Version has changed
+-				if (versionInfo.alwaysReport) {
+-					// Automatically report if user opted in for always reporting
+-					reportUpgradeEvent(info, storedVersion, true);
+-				} else {
+-					// Show upgrade prompt
+-					showVersionUpgradePrompt(info, storedVersion, currentVersion);
+-				}
++
+ 			} else if (!storedVersion) {
+ 				// Empty version in file, show install prompt
+-				showVersionUpgradePrompt(info, null, currentVersion);
++				//showVersionUpgradePrompt(info, null, currentVersion);
+ 			}
+ 		})
+ 		.catch(e => {
+ 			console.log('Failed to load version-info.json', e);
+ 			// On error, save current version for next time
+-			if (info && info.ver) {
+-				updateVersionInfo(info.ver, false, false);
+-			}
+ 		});
+ }
+ 
+@@ -3445,7 +3429,7 @@ function showVersionUpgradePrompt(info, oldVersion, newVersion) {
+ 		const saveChoice = gId('versionSaveChoice').checked;
+ 		d.body.removeChild(overlay);
+ 		// Pass saveChoice as alwaysReport parameter
+-		reportUpgradeEvent(info, oldVersion, saveChoice);
++		// reportUpgradeEvent(info, oldVersion, saveChoice);
+ 	});
+ 
+ 	gId('versionReportNo').addEventListener('click', () => {
+@@ -3572,8 +3556,7 @@ function reportUpgradeEvent(info, oldVersion, alwaysReport) {
+ 		})
+ 		.catch(e => {
+ 			console.log('Failed to report upgrade', e);
+-			showToast('Report failed', true);
+-			updateVersionInfo(info.ver, false, !!alwaysReport);
++
+ 		});
+ }
+ 
+diff --git a/wled00/data/settings_ui.htm b/wled00/data/settings_ui.htm
+index b9099c3f..8a852f07 100644
+--- a/wled00/data/settings_ui.htm
++++ b/wled00/data/settings_ui.htm
+@@ -114,9 +114,11 @@
+ 		oldUrl = "";
+ 		
+ 		gId('gen').innerHTML = str;
+-		if (gId('theme_bg_rnd').checked) {
+-			toggle("Image");
+-		} else if (gId('theme_bg_url').value.startsWith('data:')) {
++		if (gId('theme_bg_rnd').checked) { // ABC!: random images are not offered, drop a stored setting
++			gId('theme_bg_rnd').checked = false;
++			gId('theme_bg_url').value = "";
++		}
++		if (gId('theme_bg_url').value.startsWith('data:')) {
+ 			gId("bg_url").classList.add("hide");
+ 		} else oldUrl = gId("theme_bg_url").value;
+ 	}
+@@ -259,7 +261,7 @@
+ 		<span class="l"></span>: <input type="number" min=0.0 max=1.0 step=0.01 id="theme_alpha_bg" class="agi"><br>
+ 		<span class="l"></span>: <input type="text" id="theme_color_bg" maxlength="9" class="agi"><br>
+ 		BG image: <input type="file" id="theme_bg_img" accept="image/*" onchange="ownBg(this)"> <input type="button" value="Remove" onclick="removeBgImg()"><br>
+-		<span class="l"></span>: <input type="checkbox" id="theme_bg_rnd" class="agi cb" onchange="randomBg();toggle('Image');">
++		<span style="display:none"><span class="l"></span>: <input type="checkbox" id="theme_bg_rnd" class="agi cb" onchange="randomBg();toggle('Image');"></span>
+ 		<div id="Image">
+ 			<div id="bg_url">
+ 				<span class="l"></span>: <input type="text" id="theme_bg_url" class="agi"><br>
+diff --git a/wled00/data/update.htm b/wled00/data/update.htm
+index 3465d6b7..e004a265 100644
+--- a/wled00/data/update.htm
++++ b/wled00/data/update.htm
+@@ -29,24 +29,7 @@
+ 					document.querySelector('.release-name').textContent = data.release;
+ 					// assemble update URL and update release badge
+ 					if (repoUrl) {
+-						const badgeUrl = "https://img.shields.io/github/release/" + data.repo + ".svg?style=flat-square";
+-						document.querySelector('.release-repo').href = repoUrl;
+-						document.querySelector('.release-badge').src = badgeUrl;
+ 						toggle('release-download'); // only show release download item after receiving a valid data.repo
+-						// fetch latest release from GitHub to build direct bin download link
+-						fetch(`https://api.github.com/repos/${data.repo}/releases/latest`)
+-							.then(r => r.json())
+-							.then(gh => {
+-								const ver = gh.tag_name.replace(/^v/, '');
+-								const suffix = `_${ver}_${data.release}.bin`;
+-								const asset = gh.assets.find(a => a.name.endsWith(suffix));
+-								if (asset) {
+-									const binUrl = asset.browser_download_url.replace(/^https?:\/\/[^/]+/, 'https://download.wled.me');
+-									const el = document.querySelector('.release-name');
+-									el.innerHTML = `<a href="${binUrl}">${data.release}</a>`;
+-								}
+-							})
+-							.catch(() => {}); // silently ignore if GitHub API unavailable
+ 					} else {
+ 						gId('Norelease-download').classList.add("hide"); // repo invalid -> hide everything
+ 					}
+@@ -76,48 +59,7 @@
+ 			gId('bootupd').classList.add("hide");
+ 			toggle('upd');			
+ 		}
+-		async function autoUpdate() {
+-			const btn = gId('autoUpdBtn');
+-			const status = gId('autoUpdStatus');
+-			btn.disabled = true;
+-			status.textContent = '';
+-			try {
+-				const info = deviceInfo;
+-				if (!info || !info.repo || info.repo === 'unknown') {
+-					status.textContent = 'No release repository available for this build.';
+-					btn.disabled = false;
+-					return;
+-				}
+-				status.textContent = 'Checking GitHub for latest release...';
+-				const ghResp = await fetch(`https://api.github.com/repos/${info.repo}/releases/latest`);
+-				if (!ghResp.ok) throw new Error(`GitHub API error: ${ghResp.status}`);
+-				const ghRelease = await ghResp.json();
+-				const releaseVer = ghRelease.tag_name.replace(/^v/, '');
+-				const assetSuffix = `_${releaseVer}_${info.release}.bin`;
+-				const asset = ghRelease.assets.find(a => a.name.endsWith(assetSuffix));
+-				if (!asset) {
+-					const available = ghRelease.assets.map(a => a.name).join(', ');
+-					status.textContent = `Firmware not found (*${assetSuffix}). Available: ${available}`;
+-					btn.disabled = false;
+-					return;
+-				}
+-				status.textContent = `Downloading ${asset.name} (${Math.round(asset.size/1024)} KB)...`;
+-				const fwUrl = asset.browser_download_url.replace(/^https?:\/\/[^/]+/, 'https://download.wled.me');
+-				const fwResp = await fetch(fwUrl);
+-				if (!fwResp.ok) throw new Error(`Download failed: ${fwResp.status}`);
+-				const blob = await fwResp.blob();
+-				const file = new File([blob], asset.name, {type: 'application/octet-stream'});
+-				const dt = new DataTransfer();
+-				dt.items.add(file);
+-				document.querySelector('input[name="update"]').files = dt.files;
+-				status.textContent = `Downloaded ${asset.name}. Uploading to device...`;
+-				hideforms();
+-				gId('upd').submit();
+-			} catch(e) {
+-				status.textContent = 'Auto-update failed: ' + e.message;
+-				btn.disabled = false;
+-			}
+-		}
++
+ 	</script>
+ 	<style>
+ 		@import url("style.css");
+@@ -137,10 +79,9 @@
+ 		Release: <span class="sip release-name">Loading...</span><br>
+ 		<span id="Norelease-download">Latest release: Checking...<br></span>
+ 		<span id="release-download" class="hide">
+-		Latest version: <a class="release-repo" href="https://github.com/wled/WLED/releases/latest" target="_blank" rel="noopener noreferrer"
+-		style="vertical-align: text-bottom; display: inline-flex;">
+-		<img class="release-badge" alt="View latest"></a><br>
+-		<button type="button" id="autoUpdBtn" onclick="autoUpdate()">Auto update</button>
++		Latest version: <a href="https://wled-install.github.io" target="_blank" rel="noopener noreferrer"
++		style="vertical-align: text-bottom; display: inline-flex;">https://wled-install.github.io</a><br>
++		
+ 		<span id="autoUpdStatus" style="display:block;margin-top:4px;font-size:13px;"></span>
+ 		</span>
+ 		</p>

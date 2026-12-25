@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { defineText, extractJson, featuresFromDefines, parseDefine, parseEnvMetadata } from '../../src/core/firmware/pioMetadata';
+import { defineText, extractJson, featuresOf, parseDefine, parseEnvMetadata } from '../../src/core/firmware/pioMetadata';
 
 // shape as printed by PlatformIO 6.1.19 for esp32dev_ABCV43_qio (shortened), with git noise in front
 const WLED_STDOUT = `git version 2.47.1.windows.1
@@ -38,8 +38,18 @@ describe('pio metadata', () => {
     expect(defineText(m.defines, 'WLED_RELEASE_NAME')).toBe('ESP32_ETH_audioreactive_ABCV43_qio');
     expect(defineText(m.defines, 'WLED_PRODUCT_NAME')).toBe('ABC! WLED Controller V43');
     expect(defineText(m.defines, 'IDF_VER')).toBe('4.4.8.240628');
-    expect(featuresFromDefines(m.defines)).toEqual(['audioreactive', 'ethernet']);
+    expect(featuresOf(m)).toEqual(['audioreactive', 'ethernet']);
+    expect(m.usermods).toEqual([]);
     expect(m.progPath).toMatch(/firmware\.elf$/);
+  });
+
+  it('recognises MultiRelay by the linked usermod, WLED 16 sets no flag for it (V57 MRU 16.1.0)', () => {
+    const out = (libs: string[]) =>
+      JSON.stringify({ v57: { defines: ['WLED_USE_ETHERNET'], includes: { build: ['O:\\b\\wled00'], compatlib: libs, toolchain: [] } } });
+    const mru = parseEnvMetadata(out(['O:\\b\\usermods\\audioreactive', 'O:/b/usermods/multi_relay', 'O:/b/usermods/multi_relay']), 'v57');
+    expect(mru.usermods).toEqual(['audioreactive', 'multi_relay']);
+    expect(featuresOf(mru)).toEqual(['ethernet', 'multi_relay']); // audioreactive only counts when set up (UM_AUDIOREACTIVE_ENABLE)
+    expect(featuresOf(parseEnvMetadata(out([]), 'v57'))).toEqual(['ethernet']);
   });
 
   it('handles the MoonModules variant with missing flags and a framework bootloader', () => {
