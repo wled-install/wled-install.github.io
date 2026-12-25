@@ -35,7 +35,7 @@ describe('checkTarget', () => {
     const n = t('wled-16x-nightly');
     expect(checkTarget(n, info({ env: 'esp32dev', branch: 'main' }), catalog).errors.join()).toMatch(/Branch "main"/);
     expect(checkTarget(n, info({ env: 'esp32dev', branch: '16_x', version: '16.2.0-dev' }), catalog)).toEqual({
-      path: 'wled/16.2.0-dev/X',
+      path: 'wled/16.2.0-dev-wled-16x/X',
       errors: [],
     });
     const gone = checkTarget(n, info({ env: 'gone', branch: '16_x' }), catalog);

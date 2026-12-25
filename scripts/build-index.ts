@@ -59,7 +59,7 @@ for (const path of packagesIn(fwRoot)) {
 }
 const byPath = new Map(packages.map((p) => [p.path, p]));
 
-const n = nightlyEntries(nightly.value, packages);
+const n = nightlyEntries(nightly.value, packages, new Set(cat.value.firmwares.map((f) => f.id)));
 const a = autoEntries(nightly.value, packages, cat.value);
 const index: FirmwareIndex = {
   generated: new Date().toISOString(),

@@ -1,6 +1,7 @@
 /**
  * Deploy side of the firmware store: download the package ZIPs of every catalog release, nightly
- * build and release-watcher release (INS-80), check them (INS-62) and unpack them to <out>/<line>/<version>/<release_name>/.
+ * build and release-watcher release (INS-80), check them (INS-62) and unpack them to <out>/<line>/<version>/<release_name>/
+ * (nightly: <line>/<version>-<build id>/<release_name>/).
  * Then `build-index --fw <out>` and `COPY_FIRMWARE=1 FIRMWARE_DIR=<out> npm run build`.
  *
  *   npm run fetch-firmware -- --out <ordner> [--from-dir <ordner>]

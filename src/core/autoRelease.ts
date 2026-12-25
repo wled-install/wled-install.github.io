@@ -120,8 +120,13 @@ export function planBuilds(
   return out;
 }
 
-/** Watcher and env config a package belongs to: same line, tag of the watcher, env listed, version = tag version. */
-export function matchWatch(config: NightlyConfig, line: string, info: Pick<BuildInfo, 'tag' | 'env' | 'version'>) {
+/**
+ * Watcher and env config a package belongs to: same line, tag of the watcher, env listed, version = tag version.
+ * Release builds check out the tag and have no branch. A nightly built on the commit of a release also
+ * records its tag, but names its branch: it stays a nightly.
+ */
+export function matchWatch(config: NightlyConfig, line: string, info: Pick<BuildInfo, 'tag' | 'env' | 'version' | 'branch'>) {
+  if (info.branch) return null;
   for (const w of config.releases) {
     if (w.line !== line || !info.tag || !info.env) continue;
     const version = versionFromTag(w, info.tag);

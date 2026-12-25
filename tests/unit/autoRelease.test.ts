@@ -14,7 +14,7 @@ import {
 } from '../../src/core/autoRelease';
 import type { Catalog } from '../../src/core/catalog';
 import type { BuildInfo } from '../../src/core/firmware/buildInfo';
-import { packagePath, validateNightly, type NightlyConfig, type PackageRef } from '../../src/core/nightly';
+import { nightlyEntries, packagePath, validateNightly, type NightlyConfig, type PackageRef } from '../../src/core/nightly';
 import { checkTarget, isPrerelease, releaseTargets } from '../../src/core/releases';
 
 const catalog = JSON.parse(readFileSync('data/catalog.json', 'utf8')) as Catalog;
@@ -194,5 +194,37 @@ describe('release targets of the watcher', () => {
     expect(checkTarget(n, info({ version: '16.1.0', tag: null }), catalog, nightly).errors.join()).toMatch(/nicht vom Release-Wächter/);
     expect(checkTarget(n, info({ version: '16.0.1' }), catalog, nightly).errors.join()).toMatch(/passt nicht/);
     expect(matchWatch(nightly, 'wled', info({ env: 'nodemcuv2', release_name: 'ESP8266' }))?.env.label.en).toMatch(/ESP8266/);
+  });
+});
+
+describe('nightly built on the commit of a release (v16.1.0 = 16_x on 2026-12-25)', () => {
+  const release = info({ version: '16.1.0', tag: 'v16.1.0', branch: null });
+  const nightlyInfo = info({ version: '16.1.0', tag: 'v16.1.0', branch: '16_x', built_at: '2026-12-25T09:08:50Z' });
+  const targets = releaseTargets(catalog, nightly, ['wled-16.1.0-stable']);
+  const check = (tag: string, i: BuildInfo) => checkTarget(targets.get(tag)!, i, catalog, nightly);
+
+  it('gets its own folder', () => {
+    const a = check('wled-16.1.0-stable', release);
+    const b = check('wled-16x-nightly', nightlyInfo);
+    expect([a.errors, b.errors]).toEqual([[], []]);
+    expect(a.path).toBe('wled/16.1.0/ESP32');
+    expect(b.path).toBe('wled/16.1.0-wled-16x/ESP32');
+  });
+
+  it('is listed once, as nightly, and the release as stable', () => {
+    const packages: PackageRef[] = [
+      { path: check('wled-16.1.0-stable', release).path, info: release },
+      { path: check('wled-16x-nightly', nightlyInfo).path, info: nightlyInfo },
+    ];
+    expect(nightlyEntries(nightly, packages).firmwares.map((f) => [f.id, f.release])).toEqual([
+      ['wled/16.1.0-wled-16x/ESP32', 'wled-16x-nightly'],
+    ]);
+    expect(autoEntries(nightly, packages, catalog).firmwares.map((f) => [f.id, f.release])).toEqual([
+      ['wled/16.1.0/ESP32', 'wled-16.1.0-stable'],
+    ]);
+  });
+
+  it('is not accepted as a release build', () => {
+    expect(check('wled-16.1.0-stable', nightlyInfo).errors.join()).toMatch(/nicht vom Release-Wächter.*Branch "16_x"/);
   });
 });
